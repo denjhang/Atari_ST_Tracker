@@ -1,0 +1,99 @@
+00022A 1f38fa13                         ? move.b     $fa13.w, -(a7)
+00022E 1f38fa15                         ? move.b     $fa15.w, -(a7)
+000232 11fc0021fa13                     ? move.b     #$21, $fa13.w
+000238 11fc0010fa15                     ? move.b     #$10, $fa15.w
+00025A 11dffa15                         ? move.b     (a7)+, $fa15.w
+00025E 11dffa13                         ? move.b     (a7)+, $fa13.w
+0003A0 1f38fa13                         ? move.b     $fa13.w, -(a7)
+0003A4 1f38fa15                         ? move.b     $fa15.w, -(a7)
+0003A8 11fc0021fa13                     ? move.b     #$21, $fa13.w
+0003AE 11fc0010fa15                     ? move.b     #$10, $fa15.w
+0003D0 11dffa15                         ? move.b     (a7)+, $fa15.w
+0003D4 11dffa13                         ? move.b     (a7)+, $fa13.w
+0003DE 1f38fa13                         ? move.b     $fa13.w, -(a7)
+0003E2 1f38fa15                         ? move.b     $fa15.w, -(a7)
+0003E6 11fc0021fa13                     ? move.b     #$21, $fa13.w
+0003EC 11fc0010fa15                     ? move.b     #$10, $fa15.w
+00040E 11dffa15                         ? move.b     (a7)+, $fa15.w
+000412 11dffa13                         ? move.b     (a7)+, $fa13.w
+00044C 12b8fa19                         F move.b     $fa19.w, (a1)
+000454 12b8fa1f                         F move.b     $fa1f.w, (a1)
+00045C 12b8fa1b                         F move.b     $fa1b.w, (a1)
+000464 12b8fa21                         F move.b     $fa21.w, (a1)
+00046C 12b8fa1d                         F move.b     $fa1d.w, (a1)
+000474 12b8fa23                         F move.b     $fa23.w, (a1)
+00047C 12b8fa25                         F move.b     $fa25.w, (a1)
+000484 12b8fa07                         F move.b     $fa07.w, (a1)
+00048C 12b8fa09                         F move.b     $fa09.w, (a1)
+000494 12b8fa17                         F move.b     $fa17.w, (a1)
+00049C 12b8fa13                         F move.b     $fa13.w, (a1)
+0004A4 12b8fa15                         F move.b     $fa15.w, (a1)
+0004C8 4238fa19                         F clr.b      $fa19.w
+0004D6 1238fa07                         F move.b     $fa07.w, d1
+0004E4 11c1fa07                         F move.b     d1, $fa07.w
+0004EC 1238fa13                         F move.b     $fa13.w, d1
+0004FA 11c1fa13                         F move.b     d1, $fa13.w
+0004FE 11fa2b97fa1f                     F move.b     $3097(pc), $fa1f.w
+000504 11fa2b90fa19                     F move.b     $3096(pc), $fa19.w
+000510 4238fa1b                         F clr.b      $fa1b.w
+00051E 1238fa07                         F move.b     $fa07.w, d1
+00052C 11c1fa07                         F move.b     d1, $fa07.w
+000534 1238fa13                         F move.b     $fa13.w, d1
+000542 11c1fa13                         F move.b     d1, $fa13.w
+000546 11fa2b51fa21                     F move.b     $3099(pc), $fa21.w
+00054C 11fa2b4afa1b                     F move.b     $3098(pc), $fa1b.w
+000558 0238000ffa1d                     F andi.b     #$f, $fa1d.w
+000568 1238fa09                         F move.b     $fa09.w, d1
+000576 11c1fa09                         F move.b     d1, $fa09.w
+00057E 1238fa15                         F move.b     $fa15.w, d1
+00058C 11c1fa15                         F move.b     d1, $fa15.w
+000590 11fa2b09fa23                     F move.b     $309b(pc), $fa23.w
+00059E 1238fa1d                         F move.b     $fa1d.w, d1
+0005A8 11c1fa1d                         F move.b     d1, $fa1d.w
+0005B2 023800f0fa1d                     F andi.b     #$f0, $fa1d.w
+0005C2 1238fa09                         F move.b     $fa09.w, d1
+0005D0 11c1fa09                         F move.b     d1, $fa09.w
+0005D8 1238fa15                         F move.b     $fa15.w, d1
+0005E6 11c1fa15                         F move.b     d1, $fa15.w
+0005EA 11fa2ab0fa25                     F move.b     $309c(pc), $fa25.w
+0005F8 1238fa1d                         F move.b     $fa1d.w, d1
+000602 11c1fa1d                         F move.b     d1, $fa1d.w
+00060A 11fa2a93fa17                     F move.b     $309f(pc), $fa17.w
+00061A 41f88800                         F lea.l      $8800.w, a0
+000780 08b80003fa17                     F bclr.b     #$3, $fa17.w
+000794 4238fa19                         F clr.b      $fa19.w
+000798 4238fa1f                         F clr.b      $fa1f.w
+00079C 08b80005fa0b                     F bclr.b     #$5, $fa0b.w
+0007A2 08b80005fa0f                     F bclr.b     #$5, $fa0f.w
+0007AC 08f80005fa07                     F bset.b     #$5, $fa07.w
+0007B2 08f80005fa13                     F bset.b     #$5, $fa13.w
+0007BE 4238fa1b                         F clr.b      $fa1b.w
+0007C2 4238fa21                         F clr.b      $fa21.w
+0007C6 08b80005fa0b                     F bclr.b     #$5, $fa0b.w
+0007CC 08b80000fa0f                     F bclr.b     #$0, $fa0f.w
+0007D6 08f80000fa07                     F bset.b     #$0, $fa07.w
+0007DC 08f80000fa13                     F bset.b     #$0, $fa13.w
+0007E8 1238fa1d                         F move.b     $fa1d.w, d1
+0007F0 11c1fa1d                         F move.b     d1, $fa1d.w
+0007F4 4238fa23                         F clr.b      $fa23.w
+0007F8 08b80005fa0d                     F bclr.b     #$5, $fa0d.w
+0007FE 08b80005fa11                     F bclr.b     #$5, $fa11.w
+000808 08f80005fa09                     F bset.b     #$5, $fa09.w
+00080E 08f80005fa15                     F bset.b     #$5, $fa15.w
+00081A 1238fa1d                         F move.b     $fa1d.w, d1
+000822 11c1fa1d                         F move.b     d1, $fa1d.w
+000826 4238fa25                         F clr.b      $fa25.w
+00082A 08b80004fa0d                     F bclr.b     #$4, $fa0d.w
+000830 08b80004fa11                     F bclr.b     #$4, $fa11.w
+00083A 08f80004fa09                     F bset.b     #$4, $fa09.w
+000840 08f80004fa15                     F bset.b     #$4, $fa15.w
+000B8C 29bcffff88022000                 F move.l     #$ffff8802, (a4, d2.w)
+000F20 21bcffff88024000                 F move.l     #$ffff8802, (a0, d4.w)
+000F38 21bcffff88024000                 F move.l     #$ffff8802, (a0, d4.w)
+001850 45f88800                         F lea.l      $8800.w, a2
+001904 21f802128800                     ? move.l     $212.w, $8800.w
+002F9A 11fc00088800                     ? move.b     #$8, $8800.w
+002FA0 11d88802                         ? move.b     (a0)+, $8802.w
+002FB2 11fc00098800                     ? move.b     #$9, $8800.w
+002FB8 11d88802                         ? move.b     (a0)+, $8802.w
+002FCC 21f8020c8800                     ? move.l     $20c.w, $8800.w

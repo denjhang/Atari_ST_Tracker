@@ -1,0 +1,4 @@
+015314 be74ad63fa0d172be198             ? cmp.w      ([$fa0d, a4], $172be198), d7
+017A56 21a87a94472b89d777eadd53         ? move.l     $7a94(a0), ([$89d7, a0, d4.w * 8], $77eadd53)
+017E76 12b8fa1d                         ? move.b     $fa1d.w, (a1)
+0193B6 02311176c7fa19ee05defa1f         ? andi.b     #$76, ([$19ee05de], $fa1f)

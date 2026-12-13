@@ -1,0 +1,2 @@
+00060A 11fc7d4bfa03                     ? move.b     #$4b, $fa03.w
+000E60 db71e52189b9                     ? add.w      d5, ([$89b9, a1, a6.w * 4])

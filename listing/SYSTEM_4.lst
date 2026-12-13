@@ -1,0 +1,2138 @@
+000000 4154                             F dc.b       $41,$54
+000002 4f4d                             ? dc.b       $4f,$4d
+000004 00007d86                         ? ori.b      #$86, d0
+000008 00001632                         ? ori.b      #$32, d0
+00000C 86780d03                         ? or.w       $d03.w, d3
+000010 34bc4991                         ? move.w     #$4991, (a2)
+000014 07770667                         ? bchg.b     d3, $67(a7, d0.w)
+000018 0253fe00                         ? andi.w     #$fe00, (a3)
+00001C 046a13062e6b                     ? subi.w     #$1306, $2e6b(a2)
+000022 5503                             ? subq.b     #$2, d3
+000024 02044505                         ? andi.b     #$5, d4
+000028 5636ff06fa80                     ? addq.b     #$3, ([a6], a7.l * 8, $fa80)
+00002E 9b9c                             ? sub.l      d5, (a4)+
+000030 cebf                             ? dc.b       $ce,$bf
+000032 1d8d                             ? dc.b       $1d,$8d
+000034 c04e                             ? dc.b       $c0,$4e
+000036 454f                             ? dc.b       $45,$4f
+000038 2100                             ? move.l     d0, -(a0)
+00003A df9f                             ? add.l      d7, (a7)+
+00003C b9fd                             ? dc.b       $b9,$fd
+00003E 5bb8fc3b                         ? subq.l     #$5, $fc3b.w
+000042 baff                             ? dc.b       $ba,$ff
+000044 23a0bf1a4912                     ? move.l     -(a0), ([a1, a3.l * 8], $4912)
+00004A 09391ef89b17                     ? btst.l     d4, $1ef89b17.l
+000050 ff2d                             ? dc.b       $ff,$2d
+000052 8bff                             ? dc.b       $8b,$ff
+000054 0e8c                             ? dc.b       $0e,$8c
+000056 ff08                             ? dc.b       $ff,$08
+000058 e8af                             ? lsr.l      d4, d7
+00005A 46a2                             ? not.l      -(a2)
+00005C 22bc5500fc81                     ? move.l     #$5500fc81, (a1)
+000062 ab04                             ? dc.b       $ab,$04
+000064 fe26                             ? dc.b       $fe,$26
+000066 f60f                             ? dc.b       $f6,$0f
+000068 00ff                             ? dc.b       $00,$ff
+00006A 8ad8                             ? divu.w     (a0)+, d5
+00006C 91fe                             ? dc.b       $91,$fe
+00006E 2390bf0bfdc80bb8                 ? move.l     (a0), ([a1, a3.l * 8], $fdc80bb8)
+000076 3f5c391e                         ? move.w     (a4)+, $391e(a7)
+00007A 95c0                             ? suba.l     d0, a2
+00007C 5fc0                             ? sle.b      d0
+00007E fd33                             ? dc.b       $fd,$33
+000080 02305d8280fb                     ? andi.b     #$82, -$5(a0, a0.w)
+000086 034b254b                         ? movep.l    $254b(a3), d1
+00008A 827f                             ? dc.b       $82,$7f
+00008C 118e                             ? dc.b       $11,$8e
+00008E 40fe                             ? dc.b       $40,$fe
+000090 4022                             ? negx.b     -(a2)
+000092 2285                             ? move.l     d5, (a1)
+000094 37607f23                         ? move.w     -(a0), $7f23(a3)
+000098 942af2e1                         ? sub.b      -$d1f(a2), d2
+00009C 6804                             ? bvc.b      $a2
+00009E fe02                             ? dc.b       $fe,$02
+0000A0 ec23                             ? asr.b      d6, d3
+0000A2 af00                             ? dc.b       $af,$00
+0000A4 1204                             ? move.b     d4, d1
+0000A6 dc03                             ? add.b      d3, d6
+0000A8 5f23                             ? subq.b     #$7, -(a3)
+0000AA 3680                             ? move.w     d0, (a3)
+0000AC 7f45                             ? dc.b       $7f,$45
+0000AE 1c81                             ? move.b     d1, (a6)
+0000B0 fc02                             ? dc.b       $fc,$02
+0000B2 05336067                         ? btst.l     d2, $67(a3, d6.w)
+0000B6 c21b                             ? and.b      (a3)+, d1
+0000B8 a002                             ? dc.b       $a0,$02
+0000BA 32bf                             ? dc.b       $32,$bf
+0000BC 0192                             ? bclr.b     d0, (a2)
+0000BE e100                             ? asl.b      #$8, d0
+0000C0 2f8542a1                         ? move.l     d5, -$5f(a7, d4.w)
+0000C4 5028140a                         ? addq.b     #$8, $140a(a0)
+0000C8 8542                             ? dc.b       $85,$42
+0000CA a150                             ? dc.b       $a1,$50
+0000CC 2814                             ? move.l     (a4), d4
+0000CE 0a8542a15028                     ? eori.l     #$42a15028, d5
+0000D4 140a                             ? dc.b       $14,$0a
+0000D6 8542                             ? dc.b       $85,$42
+0000D8 a150                             ? dc.b       $a1,$50
+0000DA 2814                             ? move.l     (a4), d4
+0000DC 0a8542a15028                     ? eori.l     #$42a15028, d5
+0000E2 140a                             ? dc.b       $14,$0a
+0000E4 8542                             ? dc.b       $85,$42
+0000E6 a150                             ? dc.b       $a1,$50
+0000E8 2814                             ? move.l     (a4), d4
+0000EA 0a8542a15028                     ? eori.l     #$42a15028, d5
+0000F0 140a                             ? dc.b       $14,$0a
+0000F2 0500                             ? btst.l     d2, d0
+0000F4 05fe                             ? dc.b       $05,$fe
+0000F6 555c                             ? subq.w     #$2, (a4)+
+0000F8 bebf                             ? dc.b       $be,$bf
+0000FA 07f80308                         ? bset.b     d3, $308.w
+0000FE 833f                             ? dc.b       $83,$3f
+000100 17b2fd6811fe7ea4                 ? move.b     $11fe(a2, invalid.w), -$5c(a3, d7.l)
+000108 03fc                             ? dc.b       $03,$fc
+00010A 75aa                             ? dc.b       $75,$aa
+00010C 5ff0f70f5d486b11                 ? sle.b      ([a0], a7.w * 8, $5d486b11)
+000114 1a50                             ? dc.b       $1a,$50
+000116 81be                             ? dc.b       $81,$be
+000118 d446                             ? add.w      d6, d2
+00011A 5d1f                             ? subq.b     #$6, (a7)+
+00011C 71d7                             ? dc.b       $71,$d7
+00011E 1213                             ? move.b     (a3), d1
+000120 ad7e                             ? dc.b       $ad,$7e
+000122 b47f                             ? dc.b       $b4,$7f
+000124 b2e2                             ? cmpa.w     -(a2), a1
+000126 02f0                             ? dc.b       $02,$f0
+000128 81bf                             ? dc.b       $81,$bf
+00012A 0a9afbfb5e7d                     ? eori.l     #$fbfb5e7d, (a2)+
+000130 0f16                             ? btst.l     d7, (a6)
+000132 6103                             ? bsr.b      $137
+000134 c62cd0b7                         ? and.b      -$2f49(a4), d3
+000138 44699161                         ? neg.w      -$6e9f(a1)
+00013C 9aa0                             ? sub.l      -(a0), d5
+00013E 4656                             ? not.w      (a6)
+000140 f023                             ? dc.b       $f0,$23
+000142 f9bb                             ? dc.b       $f9,$bb
+000144 337f                             ? dc.b       $33,$7f
+000146 fce1                             ? dc.b       $fc,$e1
+000148 fb03                             ? dc.b       $fb,$03
+00014A 8081                             ? or.l       d1, d0
+00014C 3f47cbd2                         ? move.w     d7, -$342e(a7)
+000150 f0fd                             ? dc.b       $f0,$fd
+000152 7daf                             ? dc.b       $7d,$af
+000154 be03                             ? cmp.b      d3, d7
+000156 d7fb1a82                         ? adda.l     $da(pc, d1.l), a3
+00015A 476f                             ? dc.b       $47,$6f
+00015C 06c0                             ? dc.b       $06,$c0
+00015E 0828                             ? dc.b       $08,$28
+000160 c750                             ? and.w      d3, (a0)
+000162 7ccd                             ? moveq      #$cd, d6
+000164 1fb1c1ffdf081fc4bf3dfcbb16a9     ? move.b     ([$df081fc4]), ([$fcbb16a9, a7], a3.l * 8)
+000172 62f1                             ? bhi.b      $165
+000174 2f10                             ? move.l     (a0), -(a7)
+000176 e947                             ? asl.w      #$4, d7
+000178 6df0                             ? blt.b      $16a
+00017A 9760                             ? sub.w      d3, -(a0)
+00017C 111e                             ? move.b     (a6)+, -(a0)
+00017E 74bf                             ? moveq      #$bf, d2
+000180 defcb501                         ? adda.w     #$b501, a7
+000184 30a7                             ? move.w     -(a7), (a0)
+000186 b166                             ? eor.w      d0, -(a6)
+000188 56ab96f6                         ? addq.l     #$3, -$690a(a3)
+00018C 2337f88b                         ? move.l     -$75(a7, a7.l), -(a1)
+000190 b087                             ? cmp.l      d7, d0
+000192 7f3f                             ? dc.b       $7f,$3f
+000194 173947b2be05                     ? move.b     $47b2be05.l, -(a3)
+00019A 077f                             ? dc.b       $07,$7f
+00019C 88fe                             ? dc.b       $88,$fe
+00019E be81                             ? cmp.l      d1, d7
+0001A0 7057                             ? moveq      #$57, d0
+0001A2 00c3                             ? dc.b       $00,$c3
+0001A4 dbc4                             ? adda.l     d4, a5
+0001A6 5eecfc9d                         ? sgt.b      -$363(a4)
+0001AA 33b8794bfb51                     ? move.w     $794b.w, ([a1])
+0001B0 1afc21fa                         ? move.b     #$fa, (a5)+
+0001B4 7b11                             ? dc.b       $7b,$11
+0001B6 dee2                             ? adda.w     -(a2), a7
+0001B8 b404                             ? cmp.b      d4, d2
+0001BA d9f93bead57d                     ? adda.l     $3bead57d.l, a4
+0001C0 dc21                             ? add.b      -(a1), d6
+0001C2 fcfd                             ? dc.b       $fc,$fd
+0001C4 991a                             ? sub.b      d4, (a2)+
+0001C6 fcc1                             ? dc.b       $fc,$c1
+0001C8 c906                             ? abcd.b     d6, d4
+0001CA f8fb                             ? dc.b       $f8,$fb
+0001CC 5119                             ? subq.b     #$8, (a1)+
+0001CE fcdd                             ? dc.b       $fc,$dd
+0001D0 5a03                             ? addq.b     #$5, d3
+0001D2 fcfd                             ? dc.b       $fc,$fd
+0001D4 8810                             ? or.b       (a0), d4
+0001D6 fefe                             ? dc.b       $fe,$fe
+0001D8 a1fc                             ? dc.b       $a1,$fc
+0001DA fd68                             ? dc.b       $fd,$68
+0001DC 0cfe                             ? dc.b       $0c,$fe
+0001DE ecef                             ? dc.b       $ec,$ef
+0001E0 0de0                             ? bset.b     d6, -(a0)
+0001E2 ef47                             ? asl.w      #$7, d7
+0001E4 f2c7                             ? dc.b       $f2,$c7
+0001E6 207f                             ? dc.b       $20,$7f
+0001E8 0a211d37                         ? eori.b     #$37, -(a1)
+0001EC e02f                             ? lsr.b      d0, d7
+0001EE 2d36c07f                         ? move.l     $7f(a6, a4.w), -(a6)
+0001F2 dfbd                             ? dc.b       $df,$bd
+0001F4 687f                             ? bvc.b      $275
+0001F6 9fd1                             ? suba.l     (a1), a7
+0001F8 0f02                             ? btst.l     d7, d2
+0001FA d67bdf8f3c82e855                 ? add.w      ([$1fc], a5.l * 8, $3c82e855), d3
+000202 aefb                             ? dc.b       $ae,$fb
+000204 7e34                             ? moveq      #$34, d7
+000206 7f0c                             ? dc.b       $7f,$0c
+000208 f227                             ? dc.b       $f2,$27
+00020A b396                             ? eor.l      d1, (a6)
+00020C 7bbc                             ? dc.b       $7b,$bc
+00020E 0ffc                             ? dc.b       $0f,$fc
+000210 ffdd                             ? dc.b       $ff,$dd
+000212 5dedef7b                         ? slt.b      -$1085(a5)
+000216 753f                             ? dc.b       $75,$3f
+000218 f24a                             ? dc.b       $f2,$4a
+00021A 5a6b1257                         ? addq.w     #$5, $1257(a3)
+00021E 961c                             ? sub.b      (a4)+, d3
+000220 41f42ad7                         ? lea.l      -$29(a4, d2.l), a0
+000224 7d2a                             ? dc.b       $7d,$2a
+000226 723f                             ? moveq      #$3f, d1
+000228 720c                             ? moveq      #$c, d1
+00022A f3f6                             ? dc.b       $f3,$f6
+00022C 972b7c7f                         ? sub.b      d3, $7c7f(a3)
+000230 e2f131f0f67777bd                 ? lsr.w      $f67777bd(invalid.w)
+000238 bfefd5be                         ? cmpa.l     -$2a42(a7), a7
+00023C a0c4                             ? dc.b       $a0,$c4
+00023E 2d699d1c747a                     ? move.l     -$62e4(a1), $747a(a6)
+000244 f7f6                             ? dc.b       $f7,$f6
+000246 b82e33a8                         ? cmp.b      $33a8(a6), d4
+00024A 36b3fbd6                         ? move.w     ([]), (a3)
+00024E fcf5                             ? dc.b       $fc,$f5
+000250 e80b                             ? lsr.b      #$4, d3
+000252 fe3e                             ? dc.b       $fe,$3e
+000254 a3e7                             ? dc.b       $a3,$e7
+000256 7a6f                             ? moveq      #$6f, d5
+000258 3ff2                             ? dc.b       $3f,$f2
+00025A 8da865e0                         ? or.l       d6, $65e0(a0)
+00025E f8ef                             ? dc.b       $f8,$ef
+000260 bdce                             ? cmpa.l     a6, a6
+000262 e87d                             ? ror.w      d4, d5
+000264 bb97                             ? eor.l      d5, (a7)
+000266 c15f                             ? and.w      d0, (a7)+
+000268 e2bd                             ? ror.l      d1, d5
+00026A 7bbc                             ? dc.b       $7b,$bc
+00026C 7740                             ? dc.b       $77,$40
+00026E 6f07                             ? ble.b      $277
+000270 058d1e1a                         ? movep.w    d2, $1e1a(a5)
+000274 afbd                             ? dc.b       $af,$bd
+000276 55ae9b8a                         ? subq.l     #$2, -$6476(a6)
+00027A dcdf                             ? adda.w     (a7)+, a6
+00027C 94bf                             ? dc.b       $94,$bf
+00027E 1b772df8fb914b55f578             ? move.b     $fb914b55(invalid.w), -$a88(a5)
+000288 6f5d                             ? ble.b      $2e7
+00028A 32fe                             ? dc.b       $32,$fe
+00028C e8a1                             ? asr.l      d4, d1
+00028E 71dd                             ? dc.b       $71,$dd
+000290 5b36ebf70fedcf47                 ? subq.b     #$5, ([$fedcf47])
+000298 20f0f7a30df8fb59dd3f             ? move.l     ([$df8, a7.w * 8], $fb59dd3f), (a0)+
+0002A2 9480                             ? sub.l      d0, d2
+0002A4 3f78b285b006                     ? move.w     $b285.w, -$4ffa(a7)
+0002AA e001                             ? asr.b      #$8, d1
+0002AC 7f53                             ? dc.b       $7f,$53
+0002AE 548e                             ? addq.l     #$2, a6
+0002B0 df7f                             ? dc.b       $df,$7f
+0002B2 0005f0f7                         ? ori.b      #$f7, d5
+0002B6 b37a                             ? dc.b       $b3,$7a
+0002B8 bd65                             ? eor.w      d6, -(a5)
+0002BA d7de                             ? adda.l     (a6)+, a3
+0002BC d683                             ? add.l      d3, d3
+0002BE 1de4                             ? dc.b       $1d,$e4
+0002C0 7b41                             ? dc.b       $7b,$41
+0002C2 f5af                             ? dc.b       $f5,$af
+0002C4 7a53                             ? moveq      #$53, d5
+0002C6 6f21                             ? ble.b      $2e9
+0002C8 a7b6                             ? dc.b       $a7,$b6
+0002CA b5fb3335f8cb9877                 ? cmpa.l     ([$f8cb9b43, pc], d3.w * 2), a2
+0002D2 985d                             ? sub.w      (a5)+, d4
+0002D4 b121                             ? eor.b      d0, -(a1)
+0002D6 a78e                             ? dc.b       $a7,$8e
+0002D8 54df                             ? scc.b      (a7)+
+0002DA 6eea                             ? bgt.b      $2c6
+0002DC adcb                             ? dc.b       $ad,$cb
+0002DE ac1f                             ? dc.b       $ac,$1f
+0002E0 d95f                             ? add.w      d4, (a7)+
+0002E2 5dbd                             ? dc.b       $5d,$bd
+0002E4 7ee4                             ? moveq      #$e4, d7
+0002E6 057f                             ? dc.b       $05,$7f
+0002E8 cf65                             ? and.w      d7, -(a5)
+0002EA f996                             ? dc.b       $f9,$96
+0002EC 6529                             ? bcs.b      $317
+0002EE c8378d790baa57c5                 ? and.b      ([$baa57c5, a7]), d4
+0002F6 5fde                             ? sle.b      (a6)+
+0002F8 c3a4                             ? and.l      d1, -(a4)
+0002FA 773f                             ? dc.b       $77,$3f
+0002FC 92c7                             ? suba.w     d7, a1
+0002FE 76bf                             ? moveq      #$bf, d3
+000300 7f04                             ? dc.b       $7f,$04
+000302 067f                             ? dc.b       $06,$7f
+000304 3be7                             ? dc.b       $3b,$e7
+000306 7a92                             ? moveq      #$92, d5
+000308 fb91                             ? dc.b       $fb,$91
+00030A 05d5                             ? bset.b     d2, (a5)
+00030C 3b517ddd                         ? move.w     (a1), $7ddd(a5)
+000310 9cbb6fd5                         ? sub.l      ([$312]), d6
+000314 5f4c                             ? subq.w     #$7, a4
+000316 aa20                             ? dc.b       $aa,$20
+000318 d57e                             ? dc.b       $d5,$7e
+00031A b405                             ? cmp.b      d5, d2
+00031C 7f1f                             ? dc.b       $7f,$1f
+00031E 65a7                             ? bcs.b      $2c7
+000320 73ee                             ? dc.b       $73,$ee
+000322 a9b3                             ? dc.b       $a9,$b3
+000324 5e2daab7                         ? addq.b     #$7, -$5549(a5)
+000328 b0c3                             ? cmpa.w     d3, a0
+00032A 95773f8abfca                     ? sub.w      d2, ([, d3.l * 8], $bfca)
+000330 b31f                             ? eor.b      d1, (a7)+
+000332 7dc1                             ? dc.b       $7d,$c1
+000334 1fc5                             ? dc.b       $1f,$c5
+000336 bc1d                             ? cmp.b      (a5)+, d6
+000338 d58b                             ? addx.l     -(a3), -(a2)
+00033A b3f544da                         ? cmpa.l     -$26(a5, d4.w), a1
+00033E 4d11                             ? dc.b       $4d,$11
+000340 f197                             ? dc.b       $f1,$97
+000342 7737                             ? dc.b       $77,$37
+000344 f5de                             ? dc.b       $f5,$de
+000346 8f7c                             ? dc.b       $8f,$7c
+000348 605c                             ? bra.b      $3a6
+00034A f0d4                             ? dc.b       $f0,$d4
+00034C b7f4e0af                         ? cmpa.l     -$51(a4, a6.w), a3
+000350 5bf62301                         ? smi.b      ([a6, d2.w * 2])
+000354 40d7                             ? move.w     sr, (a7)
+000356 6ed6                             ? bgt.b      $32e
+000358 8fb0e0ef                         ? or.l       d7, -$11(a0, a6.w)
+00035C eb5c                             ? rol.w      #$5, d4
+00035E 03fe                             ? dc.b       $03,$fe
+000360 7e84                             ? moveq      #$84, d7
+000362 057f                             ? dc.b       $05,$7f
+000364 5fe904fc                         ? sle.b      $4fc(a1)
+000368 1d45df8f                         ? move.b     d5, -$2071(a6)
+00036C b2e0                             ? cmpa.w     -(a0), a1
+00036E ef3f                             ? rol.b      d7, d7
+000370 9580                             ? subx.l     d0, d2
+000372 3fcd                             ? dc.b       $3f,$cd
+000374 77ef                             ? dc.b       $77,$ef
+000376 475a                             ? dc.b       $47,$5a
+000378 f0f7                             ? dc.b       $f0,$f7
+00037A 9f46                             ? subx.w     d6, d7
+00037C c15f                             ? and.w      d0, (a7)+
+00037E d13c                             ? dc.b       $d1,$3c
+000380 ff2d                             ? dc.b       $ff,$2d
+000382 d902                             ? addx.b     d2, d4
+000384 fcfd                             ? dc.b       $fc,$fd
+000386 a753                             ? dc.b       $a7,$53
+000388 f057                             ? dc.b       $f0,$57
+00038A 70cf                             ? moveq      #$cf, d0
+00038C 7f6b                             ? dc.b       $7f,$6b
+00038E e309                             ? lsl.b      #$1, d1
+000390 f0f7                             ? dc.b       $f0,$f7
+000392 9f56                             ? sub.w      d7, (a6)
+000394 c15f                             ? and.w      d0, (a7)+
+000396 c13d                             ? dc.b       $c1,$3d
+000398 ffad                             ? dc.b       $ff,$ad
+00039A 8d27                             ? or.b       d6, -(a7)
+00039C c0df                             ? mulu.w     (a7)+, d0
+00039E 7fea                             ? dc.b       $7f,$ea
+0003A0 6b87                             ? bmi.b      $329
+0003A2 b796                             ? eor.l      d3, (a6)
+0003A4 75b7                             ? dc.b       $75,$b7
+0003A6 9fea6b3c                         ? suba.l     $6b3c(a2), a7
+0003AA 057f                             ? dc.b       $05,$7f
+0003AC 3fa280bf                         ? move.w     -(a2), -$41(a7, a0.w)
+0003B0 0bbd                             ? dc.b       $0b,$bd
+0003B2 baab6c4d                         ? cmp.l      $6c4d(a3), d5
+0003B6 e56d                             ? lsl.w      d2, d5
+0003B8 5f63                             ? subq.w     #$7, -(a3)
+0003BA 28f8fb4a                         ? move.l     $fb4a.w, (a4)+
+0003BE 27e0                             ? dc.b       $27,$e0
+0003C0 0f93                             ? bclr.b     d7, (a3)
+0003C2 5fe6                             ? sle.b      -(a6)
+0003C4 f06a                             ? dc.b       $f0,$6a
+0003C6 59d7                             ? svs.b      (a7)
+0003C8 cababec6                         ? and.l      $ffffc290(pc), d5
+0003CC 53f037e4be00                     ? sls.b      $be00(invalid.w)
+0003D2 7f5f                             ? dc.b       $7f,$5f
+0003D4 a9df                             ? dc.b       $a9,$df
+0003D6 8f44                             ? dc.b       $8f,$44
+0003D8 a00d                             ? dc.b       $a0,$0d
+0003DA c61a                             ? and.b      (a2)+, d3
+0003DC f8eb                             ? dc.b       $f8,$eb
+0003DE 6b3c                             ? bmi.b      $41c
+0003E0 057f                             ? dc.b       $05,$7f
+0003E2 a3ed                             ? dc.b       $a3,$ed
+0003E4 0af0                             ? dc.b       $0a,$f0
+0003E6 c4b759fa401d58ea55b6             ? and.l      ([$401d58ea], $55b6), d2
+0003F0 66f6                             ? bne.b      $3e8
+0003F2 6b4c                             ? bmi.b      $440
+0003F4 057f                             ? dc.b       $05,$7f
+0003F6 80f20af0                         ? divu.w     -$10(a2, d0.l), d0
+0003FA f719                             ? dc.b       $f7,$19
+0003FC 7d5f                             ? dc.b       $7d,$5f
+0003FE 632a                             ? bls.b      $42a
+000400 f8fb                             ? dc.b       $f8,$fb
+000402 1fcb                             ? dc.b       $1f,$cb
+000404 5f12                             ? subq.b     #$7, (a2)
+000406 b961                             ? eor.w      d4, -(a1)
+000408 8d9d                             ? or.l       d6, (a5)+
+00040A 77e6                             ? dc.b       $77,$e6
+00040C d4a4                             ? add.l      -(a4), d2
+00040E 6458                             ? bcc.b      $468
+000410 479d                             ? chk.w      (a5)+, d3
+000412 db8f                             ? addx.l     -(a7), -(a5)
+000414 fcef                             ? dc.b       $fc,$ef
+000416 6b4c                             ? bmi.b      $464
+000418 057f                             ? dc.b       $05,$7f
+00041A ff63                             ? dc.b       $ff,$63
+00041C fbb3                             ? dc.b       $fb,$b3
+00041E 9111                             ? sub.b      d0, (a1)
+000420 58f4e505                         ? svc.b      ([a4], a6.w * 4)
+000424 4774                             ? dc.b       $47,$74
+000426 477a                             ? dc.b       $47,$7a
+000428 196cbff7007f                     ? move.b     -$4009(a4), $7f(a4)
+00042E ff69                             ? dc.b       $ff,$69
+000430 10fcfd99                         ? move.b     #$99, (a0)+
+000434 fe01                             ? dc.b       $fe,$01
+000436 c87cdff1                         ? and.w      #$dff1, d4
+00043A f12d                             ? dc.b       $f1,$2d
+00043C fffb                             ? dc.b       $ff,$fb
+00043E 4fa7                             ? chk.w      -(a7), d7
+000440 e0ef7fc4                         ? asr.w      $7fc4(a7)
+000444 fc33                             ? dc.b       $fc,$33
+000446 fcff                             ? dc.b       $fc,$ff
+000448 fb23                             ? dc.b       $fb,$23
+00044A fafb                             ? dc.b       $fa,$fb
+00044C 56ff                             ? dc.b       $56,$ff
+00044E fd88                             ? dc.b       $fd,$88
+000450 0afe                             ? dc.b       $0a,$fe
+000452 046cf867f807                     ? subi.w     #$f867, -$7f9(a4)
+000458 207f                             ? dc.b       $20,$7f
+00045A 08ec                             ? dc.b       $08,$ec
+00045C 4abf                             ? dc.b       $4a,$bf
+00045E d78f                             ? addx.l     -(a7), -(a3)
+000460 f4ef                             ? dc.b       $f4,$ef
+000462 2bad82bf0fb1fdfd28fe             ? move.l     -$7d41(a5), ([$fdfd28fe, d0.l * 8])
+00046C 00dc                             ? dc.b       $00,$dc
+00046E 8f0c219d                         ? sbcd       -(a4), -(a7), #$219d
+000472 fe7e                             ? dc.b       $fe,$7e
+000474 147f                             ? dc.b       $14,$7f
+000476 ffa9                             ? dc.b       $ff,$a9
+000478 14fc7d88                         ? move.b     #$88, (a2)+
+00047C f12f                             ? dc.b       $f1,$2f
+00047E f6df                             ? dc.b       $f6,$df
+000480 af4c                             ? dc.b       $af,$4c
+000482 8017                             ? or.b       (a7), d0
+000484 bc72a9adbb1f                     ? cmp.w      ([$bb1f], a2.l), d6
+00048A eddf                             ? dc.b       $ed,$df
+00048C 7f2a                             ? dc.b       $7f,$2a
+00048E 057f                             ? dc.b       $05,$7f
+000490 1f62fc83                         ? move.b     -(a2), -$37d(a7)
+000494 9103                             ? subx.b     d3, d0
+000496 5081                             ? addq.l     #$8, d1
+000498 65e1                             ? bcs.b      $47b
+00049A 4b25                             ? dc.b       $4b,$25
+00049C df11                             ? add.b      d7, (a1)
+00049E b9bf                             ? dc.b       $b9,$bf
+0004A0 ffb4                             ? dc.b       $ff,$b4
+0004A2 0afe                             ? dc.b       $0a,$fe
+0004A4 3ec4                             ? move.w     d4, (a7)+
+0004A6 f907                             ? dc.b       $f9,$07
+0004A8 d8ae007f                         ? add.l      $7f(a6), d4
+0004AC 9772e93f9d82bf0fb103fc11         ? sub.w      d3, ([$9d82bf0f, a2], a6.l, $b103fc11)
+0004B8 c7fbfb4f                         ? muls.w     ([$4bapc]), d3
+0004BC fdd4                             ? dc.b       $fd,$d4
+0004BE e9e7                             ? dc.b       $e9,$e7
+0004C0 ef7b                             ? rol.w      d7, d3
+0004C2 7d82                             ? dc.b       $7d,$82
+0004C4 bfbf                             ? dc.b       $bf,$bf
+0004C6 f004                             ? dc.b       $f0,$04
+0004C8 fcfd                             ? dc.b       $fc,$fd
+0004CA c853                             ? and.w      (a3), d4
+0004CC a7f7                             ? dc.b       $a7,$f7
+0004CE fb5e                             ? dc.b       $fb,$5e
+0004D0 a3e0                             ? dc.b       $a3,$e0
+0004D2 ef43                             ? asl.w      #$7, d3
+0004D4 3c01                             ? move.w     d1, d6
+0004D6 7f5f                             ? dc.b       $7f,$5f
+0004D8 a94f                             ? dc.b       $a9,$4f
+0004DA 9dde                             ? suba.l     (a6)+, a6
+0004DC f723                             ? dc.b       $f7,$23
+0004DE 23f8fb15e3df2f3a                 ? move.l     $fb15.w, $e3df2f3a.l
+0004E6 017f                             ? dc.b       $01,$7f
+0004E8 eaf4                             ? dc.b       $ea,$f4
+0004EA f1f7                             ? dc.b       $f1,$f7
+0004EC 2323                             ? move.l     -(a3), -(a1)
+0004EE f8fb                             ? dc.b       $f8,$fb
+0004F0 15e3                             ? dc.b       $15,$e3
+0004F2 df2f3a01                         ? add.b      d7, $3a01(a7)
+0004F6 7fea                             ? dc.b       $7f,$ea
+0004F8 f4f1                             ? dc.b       $f4,$f1
+0004FA f781                             ? dc.b       $f7,$81
+0004FC 16c1                             ? move.b     d1, (a3)+
+0004FE df9f                             ? add.l      d7, (a7)+
+000500 e9df                             ? dc.b       $e9,$df
+000502 2ffa                             ? dc.b       $2f,$fa
+000504 007f                             ? dc.b       $00,$7f
+000506 ffa9                             ? dc.b       $ff,$a9
+000508 14fc1d0c                         ? move.b     #$c, (a2)+
+00050C a0f8                             ? dc.b       $a0,$f8
+00050E 91fd                             ? dc.b       $91,$fd
+000510 fda2                             ? dc.b       $fd,$a2
+000512 f187                             ? dc.b       $f1,$87
+000514 fbee                             ? dc.b       $fb,$ee
+000516 fdc8                             ? dc.b       $fd,$c8
+000518 b4a4                             ? cmp.l      -(a4), d2
+00051A 16c4                             ? move.b     d4, (a3)+
+00051C 7eff                             ? moveq      #$ff, d7
+00051E 6916                             ? bvs.b      $536
+000520 fc47                             ? dc.b       $fc,$47
+000522 c464                             ? and.w      -(a4), d2
+000524 fd1b                             ? dc.b       $fd,$1b
+000526 5c7f                             ? dc.b       $5c,$7f
+000528 bf28fde1                         ? eor.b      d7, -$21f(a0)
+00052C d73b                             ? dc.b       $d7,$3b
+00052E 147d                             ? dc.b       $14,$7d
+000530 f7e0                             ? dc.b       $f7,$e0
+000532 f661                             ? dc.b       $f6,$61
+000534 fc4e                             ? dc.b       $fc,$4e
+000536 acee                             ? dc.b       $ac,$ee
+000538 3fb582bf6ff0fdfda2f4             ? move.w     -$41(a5, a0.w), $fdfda2f4(invalid.w)
+000542 f714                             ? dc.b       $f7,$14
+000544 af1f                             ? dc.b       $af,$1f
+000546 6fb9                             ? ble.b      $501
+000548 97c0                             ? suba.l     d0, a3
+00054A b01e                             ? cmp.b      (a6)+, d0
+00054C dce6                             ? adda.w     -(a6), a6
+00054E 8bea3fd5                         ? divs.w     $3fd5(a2), d5
+000552 82bf                             ? dc.b       $82,$bf
+000554 6ff0                             ? ble.b      $546
+000556 fdfd                             ? dc.b       $fd,$fd
+000558 a2f4                             ? dc.b       $a2,$f4
+00055A f739                             ? dc.b       $f7,$39
+00055C 6e2d                             ? bgt.b      $58b
+00055E 4cb2aef47a70                     ? movem.w    $70(a2, d7.l), d2/d4-d7/a1-a3/a5/a7
+000564 bb1f                             ? eor.b      d5, (a7)+
+000566 79c1                             ? dc.b       $79,$c1
+000568 df37d8fe                         ? add.b      d7, -$2(a7, a5.l)
+00056C 7ed1                             ? moveq      #$d1, d7
+00056E f946                             ? dc.b       $f9,$46
+000570 fb8b                             ? dc.b       $fb,$8b
+000572 c61f                             ? and.b      (a7)+, d3
+000574 0222a816                         ? andi.b     #$16, -(a2)
+000578 f1dd                             ? dc.b       $f1,$dd
+00057A 57aa057f                         ? subq.l     #$3, $57f(a2)
+00057E df60                             ? add.w      d7, -(a0)
+000580 fcfb                             ? dc.b       $fc,$fb
+000582 870ff087                         ? sbcd       -(a7), -(a3), #$f087
+000586 6ffa                             ? ble.b      $582
+000588 779a                             ? dc.b       $77,$9a
+00058A 7e7f                             ? moveq      #$7f, d7
+00058C df60                             ? add.w      d7, -(a0)
+00058E 21f8fb451de0                     ? move.l     $fb45.w, $1de0.w
+000594 ef5b                             ? rol.w      #$7, d3
+000596 f2df                             ? dc.b       $f2,$df
+000598 69ba                             ? bvs.b      $554
+00059A fd7d                             ? dc.b       $fd,$7d
+00059C 8385                             ? dc.b       $83,$85
+00059E e0efcf20                         ? asr.w      -$30e0(a7)
+0005A2 e0f72fbee1df8f7ee0ef             ? asr.w      ([$e1df8f7e], d2.l * 8, $e0ef)
+0005AC 1b9c7fbfe803fc4c0fa6dd21         ? move.b     (a4)+, ([$e803fc4c], d7.l * 8, $fa6dd21)
+0005B8 5c7f                             ? dc.b       $5c,$7f
+0005BA 5ee0                             ? sgt.b      -(a0)
+0005BC f623                             ? dc.b       $f6,$23
+0005BE 1ff8                             ? dc.b       $1f,$f8
+0005C0 fb06                             ? dc.b       $fb,$06
+0005C2 e7df                             ? rol.w      (a7)+
+0005C4 7ffa                             ? dc.b       $7f,$fa
+0005C6 007f                             ? dc.b       $00,$7f
+0005C8 3fa1726a                         ? move.w     -(a1), $6a(a7, d7.w)
+0005CC 5ab7c273                         ? addq.l     #$5, $73(a7, a4.w)
+0005D0 fdc8                             ? dc.b       $fd,$c8
+0005D2 08fe                             ? dc.b       $08,$fe
+0005D4 dace                             ? adda.w     a6, a5
+0005D6 0af0                             ? dc.b       $0a,$f0
+0005D8 f72d                             ? dc.b       $f7,$2d
+0005DA fdef                             ? dc.b       $fd,$ef
+0005DC 477e                             ? dc.b       $47,$7e
+0005DE 2f68fbd114fc                     ? move.l     -$42f(a0), $14fc(a7)
+0005E4 fdac                             ? dc.b       $fd,$ac
+0005E6 5d44                             ? subq.w     #$6, d4
+0005E8 fee1                             ? dc.b       $fe,$e1
+0005EA b5efef3f                         ? cmpa.l     -$10c1(a7), a2
+0005EE 753f                             ? dc.b       $75,$3f
+0005F0 72ac                             ? moveq      #$ac, d1
+0005F2 671b                             ? beq.b      $60f
+0005F4 7f7b                             ? dc.b       $7f,$7b
+0005F6 3f22                             ? move.w     -(a2), -(a7)
+0005F8 82bf                             ? dc.b       $82,$bf
+0005FA d6fd                             ? dc.b       $d6,$fd
+0005FC fcfb                             ? dc.b       $fc,$fb
+0005FE 820e                             ? dc.b       $82,$0e
+000600 f0f7                             ? dc.b       $f0,$f7
+000602 238f09adf1b7                     ? move.l     a7, ([$f1b7], d0.l)
+000608 fb51                             ? dc.b       $fb,$51
+00060A 11fc7d4bfa03                     ? move.b     #$4b, $fa03.w
+000610 9e77826d                         ? sub.w      $6d(a7, a0.w), d7
+000614 2de2                             ? dc.b       $2d,$e2
+000616 bbf0b2f7                         ? cmpa.l     -$9(a0, a3.w), a5
+00061A 235f21bc                         ? move.l     (a7)+, $21bc(a1)
+00061E 7194                             ? dc.b       $71,$94
+000620 2bc0                             ? dc.b       $2b,$c0
+000622 6c3f                             ? bge.b      $663
+000624 f299                             ? dc.b       $f2,$99
+000626 aa7b                             ? dc.b       $aa,$7b
+000628 5068d521                         ? addq.w     #$8, -$2adf(a0)
+00062C 75ea                             ? dc.b       $75,$ea
+00062E f623                             ? dc.b       $f6,$23
+000630 21f8fb96f487                     ? move.l     $fb96.w, $f487.w
+000636 7bae                             ? dc.b       $7b,$ae
+000638 0893                             ? dc.b       $08,$93
+00063A b0c2                             ? cmpa.w     d2, a0
+00063C b65e                             ? cmp.w      (a6)+, d3
+00063E cadd                             ? mulu.w     (a5)+, d5
+000640 b77c                             ? dc.b       $b7,$7c
+000642 636c                             ? bls.b      $6b0
+000644 bb98                             ? eor.l      d5, (a0)+
+000646 996d56de                         ? sub.w      d4, $56de(a5)
+00064A 285b                             ? movea.l    (a3)+, a4
+00064C 9897                             ? sub.l      (a7), d4
+00064E 7f3f                             ? dc.b       $7f,$3f
+000650 1a82                             ? move.b     d2, (a5)
+000652 bf2f287f                         ? eor.b      d7, $287f(a7)
+000656 2f6189fb                         ? move.l     -(a1), -$7605(a7)
+00065A 4bc2                             ? dc.b       $4b,$c2
+00065C 54cacfbd                         ? dbcc       d2, $ffffd61b
+000660 3ff2                             ? dc.b       $3f,$f2
+000662 4605                             ? not.b      d5
+000664 4757                             ? dc.b       $47,$57
+000666 36bafdbf                         ? move.w     $427(pc), (a3)
+00066A bb1f                             ? eor.b      d5, (a7)+
+00066C b9e837fe                         ? cmpa.l     $37fe(a0), a4
+000670 fd48                             ? dc.b       $fd,$48
+000672 a7e4                             ? dc.b       $a7,$e4
+000674 f6f7                             ? dc.b       $f6,$f7
+000676 7b34                             ? dc.b       $7b,$34
+000678 f037                             ? dc.b       $f0,$37
+00067A 14d6                             ? move.b     (a6), (a2)+
+00067C 8fea4fc2                         ? divs.w     $4fc2(a2), d7
+000680 54ca3dcc                         ? dbcc       d2, $444e
+000684 73f7                             ? dc.b       $73,$f7
+000686 2303                             ? move.l     d3, -(a1)
+000688 403b                             ? dc.b       $40,$3b
+00068A f854                             ? dc.b       $f8,$54
+00068C 3ff2                             ? dc.b       $3f,$f2
+00068E 8b4c                             ? dc.b       $8b,$4c
+000690 e71f                             ? rol.b      #$3, d7
+000692 1e9d                             ? move.b     (a5)+, (a7)
+000694 a6db                             ? dc.b       $a6,$db
+000696 df8f                             ? addx.l     -(a7), -(a7)
+000698 66e0                             ? bne.b      $67a
+00069A cff2af763f9a3f09                 ? muls.w     ([$3f9a3f09, a2]), d7
+0006A2 eb8c                             ? lsl.l      #$5, d4
+0006A4 9784                             ? subx.l     d4, d3
+0006A6 d9fd                             ? dc.b       $d9,$fd
+0006A8 c857                             ? and.w      (a7), d4
+0006AA fe6e                             ? dc.b       $fe,$6e
+0006AC 178a                             ? dc.b       $17,$8a
+0006AE 57ea7ee4                         ? seq.b      $7ee4(a2)
+0006B2 91bf                             ? dc.b       $91,$bf
+0006B4 f5ef                             ? dc.b       $f5,$ef
+0006B6 34fd                             ? dc.b       $34,$fd
+0006B8 fefe                             ? dc.b       $fe,$fe
+0006BA 6c06                             ? bge.b      $6c2
+0006BC fec7                             ? dc.b       $fe,$c7
+0006BE 66b3                             ? bne.b      $673
+0006C0 ed47                             ? asl.w      #$6, d7
+0006C2 f217                             ? dc.b       $f2,$17
+0006C4 917f                             ? dc.b       $91,$7f
+0006C6 ade3                             ? dc.b       $ad,$e3
+0006C8 fbfb                             ? dc.b       $fb,$fb
+0006CA 91aedb7d                         ? sub.l      d0, -$2483(a6)
+0006CE 80bf                             ? dc.b       $80,$bf
+0006D0 7ff8                             ? dc.b       $7f,$f8
+0006D2 02747f7ba47e                     ? andi.w     #$7f7b, $7e(a4, a2.w)
+0006D8 347f                             ? dc.b       $34,$7f
+0006DA ffe9                             ? dc.b       $ff,$e9
+0006DC 0dfc                             ? dc.b       $0d,$fc
+0006DE fd43                             ? dc.b       $fd,$43
+0006E0 16f85b92                         ? move.b     $5b92.w, (a3)+
+0006E4 7eaf                             ? moveq      #$af, d7
+0006E6 10fe                             ? dc.b       $10,$fe
+0006E8 3eeefefe                         ? move.w     -$102(a6), (a7)+
+0006EC 531c                             ? subq.b     #$1, (a4)+
+0006EE f8fb                             ? dc.b       $f8,$fb
+0006F0 9636f0f7                         ? sub.b      -$9(a6, a7.w), d3
+0006F4 a33e                             ? dc.b       $a3,$3e
+0006F6 f82b                             ? dc.b       $f8,$2b
+0006F8 adaf                             ? dc.b       $ad,$af
+0006FA bf18                             ? eor.b      d7, (a0)+
+0006FC 7ffc                             ? dc.b       $7f,$fc
+0006FE fb4a                             ? dc.b       $fb,$4a
+000700 57e0                             ? seq.b      -(a0)
+000702 ef47                             ? asl.w      #$7, d7
+000704 2af027ef9ebf                     ? move.l     ([$9ebf]), (a5)+
+00070A 1fb908fd8be0dfbf2f08067f3f72dff2 ? move.b     $8fd8be0.l, ([$2f08067f], a5.l * 8, $3f72dff2)
+00071A 06fe                             ? dc.b       $06,$fe
+00071C 7eb4                             ? moveq      #$b4, d7
+00071E 027f                             ? dc.b       $02,$7f
+000720 07abfd59                         ? bclr.b     d3, -$2a7(a3)
+000724 fd45                             ? dc.b       $fd,$45
+000726 e0df                             ? asr.w      (a7)+
+000728 86fafd19                         ? divu.w     $443(pc), d3
+00072C b6ed4755                         ? cmpa.w     $4755(a5), a3
+000730 f047                             ? dc.b       $f0,$47
+000732 37c7                             ? dc.b       $37,$c7
+000734 0f7f                             ? dc.b       $0f,$7f
+000736 447f                             ? dc.b       $44,$7f
+000738 11f9b7a17e7f13b2                 ? move.b     $b7a17e7f.l, $13b2.w
+000740 1f59c17c                         ? move.b     (a1)+, -$3e84(a7)
+000744 df4a                             ? addx.w     -(a2), -(a7)
+000746 197d                             ? dc.b       $19,$7d
+000748 fcfd                             ? dc.b       $fc,$fd
+00074A c822                             ? and.b      -(a2), d4
+00074C 7a88                             ? moveq      #$88, d5
+00074E cafa0059                         ? mulu.w     $7a9(pc), d5
+000752 fb91                             ? dc.b       $fb,$91
+000754 7615                             ? moveq      #$15, d3
+000756 79f7                             ? dc.b       $79,$f7
+000758 f1ae                             ? dc.b       $f1,$ae
+00075A 4aedc765                         ? tas.b      -$389b(a5)
+00075E c19f                             ? and.l      d0, (a7)+
+000760 7ec7                             ? moveq      #$c7, d7
+000762 597f                             ? dc.b       $59,$7f
+000764 147f                             ? dc.b       $14,$7f
+000766 7614                             ? moveq      #$14, d3
+000768 2154d6cf                         ? move.l     (a4), -$2931(a0)
+00076C a226                             ? dc.b       $a2,$26
+00076E d68f                             ? add.l      a7, d3
+000770 fcba                             ? dc.b       $fc,$ba
+000772 c43a7abb                         ? and.b      $822f(pc), d2
+000776 1f75c1dfd25b                     ? move.b     ([]), -$2da5(a7)
+00077C 4262                             ? clr.w      -(a2)
+00077E 9fb5294285ac                     ? sub.l      d7, ([a5], $85ac)
+000784 6375                             ? bls.b      $7fb
+000786 bd1f                             ? eor.b      d6, (a7)+
+000788 f92e                             ? dc.b       $f9,$2e
+00078A 67f4                             ? beq.b      $780
+00078C 7ee0                             ? moveq      #$e0, d7
+00078E fbbe                             ? dc.b       $fb,$be
+000790 1f51c19f                         ? move.b     (a1), -$3e61(a7)
+000794 4c39                             ? dc.b       $4c,$39
+000796 fd47                             ? dc.b       $fd,$47
+000798 ed38                             ? rol.b      d6, d0
+00079A fdc8                             ? dc.b       $fd,$c8
+00079C 2b6435c7                         ? move.l     -(a4), $35c7(a5)
+0007A0 4a92                             ? tst.l      (a2)
+0007A2 df6b919d                         ? add.w      d7, -$6e63(a3)
+0007A6 d1fb3998                         ? adda.l     (d3.l), a0
+0007AA 7e84                             ? moveq      #$84, d7
+0007AC 057f                             ? dc.b       $05,$7f
+0007AE d2eaf387                         ? adda.w     -$c79(a2), a1
+0007B2 046f29427dac                     ? subi.w     #$2942, $7dac(a7)
+0007B8 b7a2                             ? eor.l      d3, -(a2)
+0007BA 6f52                             ? ble.b      $80e
+0007BC fb6e                             ? dc.b       $fb,$6e
+0007BE 1b5dbc6b                         ? move.b     (a5)+, -$4395(a5)
+0007C2 77e0                             ? dc.b       $77,$e0
+0007C4 46769bf0230bf83b                 ? not.w      $230bf83b(invalid.w)
+0007CC 703a                             ? moveq      #$3a, d0
+0007CE e9a2                             ? asl.l      d4, d2
+0007D0 50d7                             ? st.b       (a7)
+0007D2 9febbb04                         ? suba.l     -$44fc(a3), a7
+0007D6 fc07                             ? dc.b       $fc,$07
+0007D8 f4cd                             ? dc.b       $f4,$cd
+0007DA 9df6c993bd4b2962                 ? suba.l     ([, a4.l], $bd4b2962), a6
+0007E2 ffb6                             ? dc.b       $ff,$b6
+0007E4 e0f1ef47                         ? asr.w      ([a1])
+0007E8 16f077e0f8c9                     ? move.b     $f8c9(invalid.w), (a3)+
+0007EE 8df63ce0                         ? divs.w     -$20(a6, d3.l), d6
+0007F2 7ff4                             ? dc.b       $7f,$f4
+0007F4 6f78                             ? ble.b      $86e
+0007F6 f972                             ? dc.b       $f9,$72
+0007F8 c92e261a                         ? and.b      d4, $261a(a6)
+0007FC c6fbf72311b7f7f7230b             ? mulu.w     ([$19b5, pc, a7.w * 8], $f7f7230b), d3
+000806 f83b                             ? dc.b       $f8,$3b
+000808 f670                             ? dc.b       $f6,$70
+00080A 29de                             ? dc.b       $29,$de
+00080C f787                             ? dc.b       $f7,$87
+00080E 7a13                             ? moveq      #$13, d5
+000810 f064                             ? dc.b       $f0,$64
+000812 37fd                             ? dc.b       $37,$fd
+000814 eaaf                             ? lsr.l      d5, d7
+000816 79f2                             ? dc.b       $79,$f2
+000818 df12                             ? add.b      d7, (a2)
+00081A bdfe                             ? dc.b       $bd,$fe
+00081C 99b7fa11                         ? sub.l      d4, $11(a7, a7.l)
+000820 19fc                             ? dc.b       $19,$fc
+000822 45e85f86                         ? lea.l      $5f86(a0), a2
+000826 e1df                             ? asl.w      (a7)+
+000828 a45b                             ? dc.b       $a4,$5b
+00082A 3f8285bf84b203fc69590ffc         ? move.w     d2, ([$84b203fc], a0.w * 4, $69590ffc)
+000836 7f65                             ? dc.b       $7f,$65
+000838 617f                             ? bsr.b      $8b9
+00083A 803f                             ? dc.b       $80,$3f
+00083C 0318                             ? btst.l     d1, (a0)+
+00083E 047f                             ? dc.b       $04,$7f
+000840 afa7                             ? dc.b       $af,$a7
+000842 00ff                             ? dc.b       $00,$ff
+000844 7f7f                             ? dc.b       $7f,$7f
+000846 e400                             ? asr.b      #$2, d0
+000848 0c7f                             ? dc.b       $0c,$7f
+00084A 53c2                             ? sls.b      d2
+00084C fb07                             ? dc.b       $fb,$07
+00084E e004                             ? asr.b      #$8, d4
+000850 fffa                             ? dc.b       $ff,$fa
+000852 7f7f                             ? dc.b       $7f,$7f
+000854 2b02                             ? move.l     d2, -(a5)
+000856 fe38                             ? dc.b       $fe,$38
+000858 2e0c                             ? move.l     a4, d7
+00085A fe7e                             ? dc.b       $fe,$7e
+00085C 04017f58                         ? subi.b     #$58, d1
+000860 e84f                             ? lsr.w      #$4, d7
+000862 6002                             ? bra.b      $866
+000864 fe96                             ? dc.b       $fe,$96
+000866 a609                             ? dc.b       $a6,$09
+000868 24c0                             ? move.l     d0, (a2)+
+00086A 5f44                             ? subq.w     #$7, d4
+00086C fd21                             ? dc.b       $fd,$21
+00086E 2020                             ? move.l     -(a0), d0
+000870 fb70                             ? dc.b       $fb,$70
+000872 13f038a27ee40004                 ? move.b     -$5e(a0, d3.l), $7ee40004.l
+00087A 7fb1                             ? dc.b       $7f,$b1
+00087C d49f                             ? add.l      (a7)+, d2
+00087E c004                             ? and.b      d4, d0
+000880 fce1                             ? dc.b       $fc,$e1
+000882 4a13                             ? tst.b      (a3)
+000884 5080                             ? addq.l     #$8, d0
+000886 bf08                             ? cmpm.b     (a0)+, (a7)+
+000888 fa03                             ? dc.b       $fa,$03
+00088A 4ac7                             ? tas.b      d7
+00088C 9f80                             ? subx.l     d0, d7
+00088E 8727                             ? or.b       d3, -(a7)
+000890 f58d                             ? dc.b       $f5,$8d
+000892 6f05                             ? ble.b      $899
+000894 7fc2                             ? dc.b       $7f,$c2
+000896 edfe                             ? dc.b       $ed,$fe
+000898 b59f                             ? eor.l      d2, (a7)+
+00089A bbc0                             ? cmpa.l     d0, a5
+00089C 1fc0                             ? dc.b       $1f,$c0
+00089E 22fcfdb655f0                     ? move.l     #$fdb655f0, (a1)+
+0008A4 f70f                             ? dc.b       $f7,$0f
+0008A6 3fe0                             ? dc.b       $3f,$e0
+0008A8 efb7                             ? roxl.l     d7, d7
+0008AA b581                             ? eor.l      d2, d1
+0008AC bf72b62c                         ? eor.w      d7, $2c(a2, a3.w)
+0008B0 a54d                             ? dc.b       $a5,$4d
+0008B2 9b313803                         ? sub.b      d5, $3(a1, d3.l)
+0008B6 795f                             ? dc.b       $79,$5f
+0008B8 24fafc2d                         ? move.l     $4e7(pc), (a2)+
+0008BC 67f0                             ? beq.b      $8ae
+0008BE 0edd                             ? dc.b       $0e,$dd
+0008C0 437e                             ? dc.b       $43,$7e
+0008C2 1daab919745f                     ? move.b     -$46e7(a2), $5f(a6, d7.w)
+0008C8 8055                             ? or.w       (a5), d0
+0008CA a0de                             ? dc.b       $a0,$de
+0008CC 6f8b                             ? ble.b      $859
+0008CE 017f                             ? dc.b       $01,$7f
+0008D0 de47                             ? add.w      d7, d7
+0008D2 017f                             ? dc.b       $01,$7f
+0008D4 7c01                             ? moveq      #$1, d6
+0008D6 c43b1083                         ? and.b      $85b(pc, d1.w), d2
+0008DA 731f                             ? dc.b       $73,$1f
+0008DC 9bd8                             ? suba.l     (a0)+, a5
+0008DE da8b                             ? add.l      a3, d5
+0008E0 44f77180                         ? move.w     (d7.w), ccr
+0008E4 f776                             ? dc.b       $f7,$76
+0008E6 0e62                             ? dc.b       $0e,$62
+0008E8 1e1b                             ? move.b     (a3)+, d7
+0008EA 81356806                         ? or.b       d0, $6(a5, d6.l)
+0008EE dd5b                             ? add.w      d6, (a3)+
+0008F0 8800                             ? or.b       d0, d4
+0008F2 2a50                             ? movea.l    (a0), a5
+0008F4 df6fbb00                         ? add.w      d7, -$4500(a7)
+0008F8 7f1f                             ? dc.b       $7f,$1f
+0008FA 2d08                             ? move.l     a0, -(a6)
+0008FC fc31                             ? dc.b       $fc,$31
+0008FE 1810                             ? move.b     (a0), d4
+000900 fb44                             ? dc.b       $fb,$44
+000902 3706                             ? move.w     d6, -(a3)
+000904 eb90                             ? roxl.l     #$5, d0
+000906 4a25                             ? tst.b      -(a5)
+000908 09d8                             ? bset.b     d4, (a0)+
+00090A 22d1                             ? move.l     (a1), (a1)+
+00090C fda8                             ? dc.b       $fd,$a8
+00090E 5f7787eee6c2                     ? subq.w     #$7, ([$e6c2])
+000914 45e0                             ? dc.b       $45,$e0
+000916 34d6                             ? move.w     (a6), (a2)+
+000918 3a55                             ? movea.w    (a5), a5
+00091A 8b64                             ? or.w       d5, -(a4)
+00091C dc4e                             ? add.w      a6, d6
+00091E d962                             ? add.w      d4, -(a2)
+000920 58ab01d5                         ? addq.l     #$4, $1d5(a3)
+000924 8ff2efa395813f6c3320             ? divs.w     ([$9581, a6.l * 8], $3f6c3320), d7
+00092E d6e0                             ? adda.w     -(a0), a3
+000930 8478eab2                         ? or.w       $eab2.w, d2
+000934 4874f99341bd4ad5                 ? pea.l      ([, a7.l], $41bd4ad5)
+00093C da4c                             ? add.w      a4, d5
+00093E 504d                             ? addq.w     #$8, a5
+000940 c481                             ? and.l      d1, d2
+000942 649e                             ? bcc.b      $8e2
+000944 aacd                             ? dc.b       $aa,$cd
+000946 25ec                             ? dc.b       $25,$ec
+000948 d0b5f5b60e44d9fa38fc             ? add.l      ([$e44d9fa], a7.w * 4, $38fc), d0
+000952 d37e                             ? dc.b       $d3,$7e
+000954 f709                             ? dc.b       $f7,$09
+000956 487d                             ? dc.b       $48,$7d
+000958 b428f0f7                         ? cmp.b      -$f09(a0), d2
+00095C c40f                             ? dc.b       $c4,$0f
+00095E feb5                             ? dc.b       $fe,$b5
+000960 a6d7                             ? dc.b       $a6,$d7
+000962 a341                             ? dc.b       $a3,$41
+000964 8d085524                         ? sbcd       -(a0), -(a6), #$5524
+000968 7afc                             ? moveq      #$fc, d5
+00096A e5be                             ? rol.l      d2, d6
+00096C 9b83                             ? subx.l     d3, d5
+00096E 9b06                             ? subx.b     d6, d5
+000970 b7a1                             ? eor.l      d3, -(a1)
+000972 78df                             ? moveq      #$df, d4
+000974 e4b9                             ? ror.l      d2, d1
+000976 bbec4b5b                         ? cmpa.l     $4b5b(a4), a5
+00097A 6fe3                             ? ble.b      $95f
+00097C 7ded                             ? dc.b       $7d,$ed
+00097E 5bf8a787                         ? smi.b      $a787.w
+000982 51b4825b                         ? subq.l     #$8, $5b(a4, a0.w)
+000986 f146                             ? dc.b       $f1,$46
+000988 f7d1                             ? dc.b       $f7,$d1
+00098A 7ec0                             ? moveq      #$c0, d7
+00098C df66                             ? add.w      d7, -(a6)
+00098E 78fc                             ? moveq      #$fc, d4
+000990 3d71d1d1180c                     ? move.w     ([]), $180c(a6)
+000996 8a5f                             ? or.w       (a7)+, d5
+000998 243afdd5                         ? move.l     $76f(pc), d2
+00099C 8cbb0635                         ? or.l       $9d3(pc, d0.w), d6
+0009A0 8e8d                             ? dc.b       $8e,$8d
+0009A2 c04e                             ? dc.b       $c0,$4e
+0009A4 d51e                             ? add.b      d2, (a6)+
+0009A6 0158                             ? bchg.b     d0, (a0)+
+0009A8 3ae8c6fb                         ? move.w     -$3905(a0), (a5)+
+0009AC 7a3f                             ? moveq      #$3f, d5
+0009AE ba3f                             ? dc.b       $ba,$3f
+0009B0 ed77                             ? roxl.w     d6, d7
+0009B2 6f2f                             ? ble.b      $9e3
+0009B4 4fac7e66                         ? chk.w      $7e66(a4), d7
+0009B8 1fed                             ? dc.b       $1f,$ed
+0009BA 07fc                             ? dc.b       $07,$fc
+0009BC e528                             ? lsl.b      d2, d0
+0009BE 08fe                             ? dc.b       $08,$fe
+0009C0 7e64                             ? moveq      #$64, d7
+0009C2 daef1e8f                         ? adda.w     $1e8f(a7), a5
+0009C6 2996dd3e5a10f8534483             ? move.l     (a6), ([$5a10f853, a4], a5.l * 4, $4483)
+0009D0 e0ef474e                         ? asr.w      $474e(a7)
+0009D4 fbdd                             ? dc.b       $fb,$dd
+0009D6 55b07b3fe2bf8fb601fe3824         ? subq.l     #$2, ([$e2bf8fb6, a0], d7.l * 2, $1fe3824)
+0009E2 03fc                             ? dc.b       $03,$fc
+0009E4 d94e                             ? addx.w     -(a6), -(a4)
+0009E6 fdbb                             ? dc.b       $fd,$bb
+0009E8 44d7                             ? move.w     (a7), ccr
+0009EA bf3b                             ? dc.b       $bf,$3b
+0009EC f5f7                             ? dc.b       $f5,$f7
+0009EE 05e5                             ? bset.b     d2, -(a5)
+0009F0 4ffbddd0                         ? lea.l      (invalid.w), a7
+0009F4 ccdd                             ? mulu.w     (a5)+, d6
+0009F6 8ffaefa3                         ? divs.w     $fffff99b(pc), d7
+0009FA 6580                             ? bcs.b      $97c
+0009FC 3f12                             ? move.w     (a2), -(a7)
+0009FE f4fe                             ? dc.b       $f4,$fe
+000A00 2b4b7d5f                         ? move.l     a3, $7d5f(a5)
+000A04 a9ef                             ? dc.b       $a9,$ef
+000A06 5b7e                             ? dc.b       $5b,$7e
+000A08 c0df                             ? mulu.w     (a7)+, d0
+000A0A 8f1c                             ? or.b       d7, (a4)+
+000A0C 59db                             ? svs.b      (a3)+
+000A0E 89aebd8f                         ? or.l       d4, -$4271(a6)
+000A12 1604                             ? move.b     d4, d3
+000A14 fe08                             ? dc.b       $fe,$08
+000A16 cff947ef67bc                     ? muls.w     $47ef67bc.l, d7
+000A1C bf14                             ? eor.b      d7, (a4)
+000A1E d5d9                             ? adda.l     (a1)+, a2
+000A20 9aebefa5                         ? suba.w     -$105b(a3), a5
+000A24 3c7f                             ? dc.b       $3c,$7f
+000A26 b2e0                             ? cmpa.w     -(a0), a1
+000A28 4c0a                             ? dc.b       $4c,$0a
+000A2A be41                             ? cmp.w      d1, d7
+000A2C cfe5                             ? muls.w     -(a5), d7
+000A2E ef47                             ? asl.w      #$7, d7
+000A30 f2c7                             ? dc.b       $f2,$c7
+000A32 64f4                             ? bcc.b      $a28
+000A34 364f                             ? movea.w    a7, a3
+000A36 80ff                             ? dc.b       $80,$ff
+000A38 eefc                             ? dc.b       $ee,$fc
+000A3A 7db4                             ? dc.b       $7d,$b4
+000A3C 18f0f723ff2bf0225393             ? move.b     ([$ff2b, a0, a7.w * 8], $f0225393), (a4)+
+000A46 4cf50541e0ef                     ? movem.l    -$11(a5, a6.w), d0/d6/a0/a2
+000A4C 4766                             ? dc.b       $47,$66
+000A4E 2aff                             ? dc.b       $2a,$ff
+000A50 ae04                             ? dc.b       $ae,$04
+000A52 aa40                             ? dc.b       $aa,$40
+000A54 5af7d17ec0df8f02                 ? spl.b      ([$c0df8f02, a7])
+000A5C e06f                             ? lsr.w      d0, d7
+000A5E 59dc                             ? svs.b      (a4)+
+000A60 a2c4                             ? dc.b       $a2,$c4
+000A62 f62d                             ? dc.b       $f6,$2d
+000A64 4f13                             ? dc.b       $4f,$13
+000A66 d564                             ? add.w      d2, -(a4)
+000A68 e5ead859                         ? roxl.w     -$27a7(a2)
+000A6C a2bb                             ? dc.b       $a2,$bb
+000A6E 1f89                             ? dc.b       $1f,$89
+000A70 fc6c                             ? dc.b       $fc,$6c
+000A72 fae0                             ? dc.b       $fa,$e0
+000A74 12b0bf74f72d1b90                 ? move.b     $f72d1b90(a0, invalid.w), (a1)
+000A7C a778                             ? dc.b       $a7,$78
+000A7E e51f                             ? rol.b      #$2, d7
+000A80 d59f                             ? add.l      d2, (a7)+
+000A82 68da                             ? bvc.b      $a5e
+000A84 eecd                             ? dc.b       $ee,$cd
+000A86 be57                             ? cmp.w      (a7), d7
+000A88 fffb                             ? dc.b       $ff,$fb
+000A8A 6819                             ? bvc.b      $aa5
+000A8C e0ef5b01                         ? asr.w      $5b01(a7)
+000A90 f067                             ? dc.b       $f0,$67
+000A92 f75b                             ? dc.b       $f7,$5b
+000A94 f437                             ? dc.b       $f4,$37
+000A96 3b361a74                         ? move.w     $74(a6, d1.l), -(a5)
+000A9A 5b1d                             ? subq.b     #$5, (a5)+
+000A9C eb47                             ? asl.w      #$5, d7
+000A9E 7ee4                             ? moveq      #$e4, d7
+000AA0 6767                             ? beq.b      $b09
+000AA2 8464                             ? or.w       -(a4), d2
+000AA4 aaaf                             ? dc.b       $aa,$af
+000AA6 d45f                             ? add.w      (a7)+, d2
+000AA8 bafd                             ? dc.b       $ba,$fd
+000AAA 995d                             ? sub.w      d4, (a5)+
+000AAC bb6ebf4b                         ? eor.w      d5, -$40b5(a6)
+000AB0 bf45                             ? eor.w      d7, d5
+000AB2 7f0d                             ? dc.b       $7f,$0d
+000AB4 e2eecaca                         ? lsr.w      -$3536(a6)
+000AB8 f4a3                             ? dc.b       $f4,$a3
+000ABA 1581bf1ffd46df1f                 ? move.b     d1, ([a2], a3.l * 8, $fd46df1f)
+000AC2 f9fe                             ? dc.b       $f9,$fe
+000AC4 584b                             ? addq.w     #$4, a3
+000AC6 566d43b1                         ? addq.w     #$3, $43b1(a5)
+000ACA 4cd44377                         ? movem.l    (a4), d0-d2/d4-d6/a0-a1/a6
+000ACE f6e7                             ? dc.b       $f6,$e7
+000AD0 ee47                             ? asr.w      #$7, d7
+000AD2 4f0a                             ? dc.b       $4f,$0a
+000AD4 04ca                             ? dc.b       $04,$ca
+000AD6 a8b9                             ? dc.b       $a8,$b9
+000AD8 8db0f697                         ? or.l       d6, -$69(a0, a7.w)
+000ADC 6e3f                             ? bgt.b      $b1d
+000ADE ffb2                             ? dc.b       $ff,$b2
+000AE0 9de7                             ? suba.l     -(a7), a6
+000AE2 f8f6                             ? dc.b       $f8,$f6
+000AE4 5b7e                             ? dc.b       $5b,$7e
+000AE6 6be7                             ? bmi.b      $acf
+000AE8 aeb7                             ? dc.b       $ae,$b7
+000AEA 7583                             ? dc.b       $75,$83
+000AEC 63fd                             ? bls.b      $aeb
+000AEE acf2                             ? dc.b       $ac,$f2
+000AF0 f7d1                             ? dc.b       $f7,$d1
+000AF2 62c0                             ? bhi.b      $ab4
+000AF4 df8f                             ? addx.l     -(a7), -(a7)
+000AF6 02e0                             ? dc.b       $02,$e0
+000AF8 77ef                             ? dc.b       $77,$ef
+000AFA 8ff75c19                         ? divs.w     $19(a7, d5.l), d7
+000AFE d578647a                         ? add.w      d2, $647a.w
+000B02 b844                             ? cmp.w      d4, d4
+000B04 a587                             ? dc.b       $a5,$87
+000B06 6e3f                             ? bgt.b      $b47
+000B08 f2e3                             ? dc.b       $f2,$e3
+000B0A 4457                             ? neg.w      (a7)
+000B0C f959                             ? dc.b       $f9,$59
+000B0E 3664                             ? movea.w    -(a4), a3
+000B10 fb4b                             ? dc.b       $fb,$4b
+000B12 f7be                             ? dc.b       $f7,$be
+000B14 6568                             ? bcs.b      $b7e
+000B16 9adb                             ? suba.w     (a3)+, a5
+000B18 b6d2                             ? cmpa.w     (a2), a3
+000B1A 6ff9                             ? ble.b      $b15
+000B1C fdb6                             ? dc.b       $fd,$b6
+000B1E 0bf0f7d1                         ? bset.b     d5, ([])
+000B22 36c0                             ? move.w     d0, (a3)+
+000B24 df8f                             ? addx.l     -(a7), -(a7)
+000B26 fcaf                             ? dc.b       $fc,$af
+000B28 4780                             ? chk.w      d0, d3
+000B2A 98a9e25b                         ? sub.l      -$1da5(a1), d4
+000B2E 09c9f8c2                         ? movep.l    d4, -$73e(a1)
+000B32 fa5d                             ? dc.b       $fa,$5d
+000B34 eb12                             ? roxl.b     #$5, d2
+000B36 d57d                             ? dc.b       $d5,$7d
+000B38 da7ac2ee                         ? add.w      $ffffce28(pc), d5
+000B3C 4722                             ? dc.b       $47,$22
+000B3E 4255                             ? clr.w      (a5)
+000B40 c46a7495                         ? and.w      $7495(a2), d2
+000B44 e52f                             ? lsl.b      d2, d7
+000B46 ddfb9184                         ? adda.l     (a1.w), a6
+000B4A d086                             ? add.l      d6, d0
+000B4C 8866                             ? or.w       -(a6), d4
+000B4E 68b8                             ? bvc.b      $b08
+000B50 f57f                             ? dc.b       $f5,$7f
+000B52 e4fb                             ? dc.b       $e4,$fb
+000B54 6d5f                             ? blt.b      $bb5
+000B56 e06f                             ? lsr.w      d0, d7
+000B58 49d6                             ? lea.l      (a6), a4
+000B5A 5f59                             ? subq.w     #$7, (a1)+
+000B5C f42b                             ? dc.b       $f4,$2b
+000B5E 417d                             ? dc.b       $41,$7d
+000B60 1fa88f47e6df                     ? move.b     -$70b9(a0), -$21(a7, a6.w)
+000B66 8f44                             ? dc.b       $8f,$44
+000B68 e5fe                             ? dc.b       $e5,$fe
+000B6A 2a3f                             ? dc.b       $2a,$3f
+000B6C 12f9b8fcfdb6                     ? move.b     $b8fcfdb6.l, (a1)+
+000B72 35f0                             ? dc.b       $35,$f0
+000B74 b7b4d65f                         ? eor.l      d3, $5f(a4, a5.w)
+000B78 99ea5706                         ? suba.l     $5706(a2), a4
+000B7C 7d72                             ? dc.b       $7d,$72
+000B7E f225                             ? dc.b       $f2,$25
+000B80 987d                             ? dc.b       $98,$7d
+000B82 b62cfd89                         ? cmp.b      -$277(a4), d3
+000B86 b2f9f70d13c1                     ? cmpa.w     $f70d13c1.l, a1
+000B8C d1e5                             ? adda.l     -(a5), a0
+000B8E efb7                             ? roxl.l     d7, d7
+000B90 0d81                             ? bclr.b     d6, d1
+000B92 3f9debbfa5b5feca543fabf4         ? move.w     (a5)+, ([$a5b5feca], a6.l * 2, $543fabf4)
+000B9E f92b                             ? dc.b       $f9,$2b
+000BA0 0b22                             ? btst.l     d5, -(a2)
+000BA2 f467                             ? dc.b       $f4,$67
+000BA4 279f98f2                         ? move.l     (a7)+, -$e(a3, a1.l)
+000BA8 072ff1f9                         ? btst.l     d3, -$e07(a7)
+000BAC 585c                             ? addq.w     #$4, (a4)+
+000BAE ff6b                             ? dc.b       $ff,$6b
+000BB0 6a23                             ? bpl.b      $bd5
+000BB2 e0ef662d                         ? asr.w      $662d(a7)
+000BB6 813f                             ? dc.b       $81,$3f
+000BB8 5bb6fe44                         ? subq.l     #$5, $44(a6, a7.l)
+000BBC d9fc764b5ef6                     ? adda.l     #$764b5ef6, a4
+000BC2 25b5f2f7bdf6c1df8fea             ? move.l     -$9(a5, a7.w), ([$c1df8fea])
+000BCC 6f0c                             ? ble.b      $bda
+000BCE 01b0bf06d3bf                     ? bclr.b     d0, ([a0], a3.l * 8, $d3bf)
+000BD4 8b00                             ? sbcd.b     d0, d5
+000BD6 f8fb                             ? dc.b       $f8,$fb
+000BD8 5e21                             ? addq.b     #$7, -(a1)
+000BDA e0efa78c                         ? asr.w      -$5874(a7)
+000BDE 027f                             ? dc.b       $02,$7f
+000BE0 e768                             ? lsl.w      d3, d0
+000BE2 fefd                             ? dc.b       $fe,$fd
+000BE4 e8fe                             ? dc.b       $e8,$fe
+000BE6 2eec6f4c                         ? move.l     $6f4c(a4), (a7)+
+000BEA f3f7                             ? dc.b       $f3,$f7
+000BEC 05edef67                         ? bset.b     d2, -$1099(a5)
+000BF0 b581                             ? eor.l      d2, d1
+000BF2 3f35f0fc                         ? move.w     -$4(a5, a7.w), -(a7)
+000BF6 fda2                             ? dc.b       $fd,$a2
+000BF8 ff77                             ? dc.b       $ff,$77
+000BFA 1100                             ? move.b     d0, -(a0)
+000BFC 7f43                             ? dc.b       $7f,$43
+000BFE e42f                             ? lsr.b      d2, d7
+000C00 52f1f7b352c01f959a007fbf         ? shi.b      ([$52c01f95, a7.w * 8], $9a007fbf)
+000C0C 62fe                             ? bhi.b      $c0c
+000C0E fb91                             ? dc.b       $fb,$91
+000C10 86c0                             ? divu.w     d0, d3
+000C12 0e14                             ? dc.b       $0e,$14
+000C14 c6df                             ? mulu.w     (a7)+, d3
+000C16 8ff6efc20b12                     ? divs.w     ([], $b12), d7
+000C1C f722                             ? dc.b       $f7,$22
+000C1E 957f                             ? dc.b       $95,$7f
+000C20 5f30fe76                         ? subq.b     #$7, $76(a0, a7.l)
+000C24 c0dd                             ? mulu.w     (a5)+, d0
+000C26 cf6a007f                         ? and.w      d7, $7f(a2)
+000C2A b4e901fc                         ? cmpa.w     $1fc(a1), a2
+000C2E fdac                             ? dc.b       $fd,$ac
+000C30 f277                             ? dc.b       $f2,$77
+000C32 f176                             ? dc.b       $f1,$76
+000C34 5267                             ? addq.w     #$1, -(a7)
+000C36 ef47                             ? asl.w      #$7, d7
+000C38 6476                             ? bcc.b      $cb0
+000C3A 08ec                             ? dc.b       $08,$ec
+000C3C 40a1                             ? negx.l     -(a1)
+000C3E f301                             ? dc.b       $f3,$01
+000C40 eb0b                             ? lsl.b      #$5, d3
+000C42 eedf                             ? dc.b       $ee,$df
+000C44 85f705f52f52ee67                 ? divs.w     ([$2f52ee67]), d2
+000C4C f521                             ? dc.b       $f5,$21
+000C4E b5f21d7b3febff51a4fef7b3         ? cmpa.l     ([$3febff51, a2], $a4fef7b3), a2
+000C5A 2ac0                             ? move.l     d0, (a5)+
+000C5C df8f                             ? addx.l     -(a7), -(a7)
+000C5E 0c80ecb73fb6                     ? cmpi.l     #$ecb73fb6, d0
+000C64 1ff1                             ? dc.b       $1f,$f1
+000C66 df85                             ? addx.l     d5, d7
+000C68 efe3                             ? dc.b       $ef,$e3
+000C6A f22f                             ? dc.b       $f2,$2f
+000C6C 525e                             ? addq.w     #$1, (a6)+
+000C6E 80d8                             ? divu.w     (a0)+, d0
+000C70 b703                             ? eor.b      d3, d3
+000C72 eefd                             ? dc.b       $ee,$fd
+000C74 a8ff                             ? dc.b       $a8,$ff
+000C76 7e56                             ? moveq      #$56, d7
+000C78 4709                             ? dc.b       $47,$09
+000C7A aebf                             ? dc.b       $ae,$bf
+000C7C 24d5                             ? move.l     (a5), (a2)+
+000C7E eea1                             ? asr.l      d7, d1
+000C80 fb59                             ? dc.b       $fb,$59
+000C82 03e0                             ? bset.b     d1, -(a0)
+000C84 ef1f                             ? rol.b      #$7, d7
+000C86 da1f                             ? add.b      (a7)+, d5
+000C88 0039fe4a5cef47f8                 ? ori.b      #$4a, $5cef47f8.l
+000C90 77e1                             ? dc.b       $77,$e1
+000C92 fb56                             ? dc.b       $fb,$56
+000C94 fe7d                             ? dc.b       $fe,$7d
+000C96 41fa436a                         ? lea.l      $5002(pc), a0
+000C9A b503                             ? eor.b      d2, d3
+000C9C 6e3f                             ? bgt.b      $cdd
+000C9E e2bf                             ? ror.l      d1, d7
+000CA0 9fd5                             ? suba.l     (a5), a7
+000CA2 fbd1                             ? dc.b       $fb,$d1
+000CA4 fd65                             ? dc.b       $fd,$65
+000CA6 7c1a                             ? moveq      #$1a, d6
+000CA8 8fdd                             ? divs.w     (a5)+, d7
+000CAA cf1a                             ? and.b      d7, (a2)+
+000CAC 007f                             ? dc.b       $00,$7f
+000CAE d2af7e24                         ? add.l      $7e24(a7), d1
+000CB2 7f00                             ? dc.b       $7f,$00
+000CB4 6407                             ? bcc.b      $cbd
+000CB6 0a7d                             ? dc.b       $0a,$7d
+000CB8 2daaef82ff7e220d27aa             ? move.l     -$107e(a2), ([$220d27aa, a6])
+000CC2 bf2f487f                         ? eor.b      d7, $487f(a7)
+000CC6 48ad7b13d78f                     ? movem.w    d0-d1/d4/a0-a1/a3-a6, -$2871(a5)
+000CCC f6ef                             ? dc.b       $f6,$ef
+000CCE 0bea47c4                         ? bset.b     d5, $47c4(a2)
+000CD2 df02                             ? addx.b     d2, d7
+000CD4 5022                             ? addq.b     #$8, -(a2)
+000CD6 c6b7f4ef                         ? and.l      -$11(a7, a7.w), d3
+000CDA 0bc6                             ? bset.b     d5, d6
+000CDC df20                             ? add.b      d7, -(a0)
+000CDE 5b3f                             ? dc.b       $5b,$3f
+000CE0 923f                             ? dc.b       $92,$3f
+000CE2 00b20385f1f723fdbbf0f7ed         ? ori.l      #$385f1f7, ([$bbf0f7ed])
+000CEE 5175a2fa                         ? subq.w     #$8, -$6(a5, a2.w)
+000CF2 8b94                             ? or.l       d5, (a4)
+000CF4 1720                             ? move.b     -(a0), -(a3)
+000CF6 f6fb                             ? dc.b       $f6,$fb
+000CF8 590d                             ? dc.b       $59,$0d
+000CFA 5fba                             ? dc.b       $5f,$ba
+000CFC 9fd5                             ? suba.l     (a5), a7
+000CFE ff7e                             ? dc.b       $ff,$7e
+000D00 647f                             ? bcc.b      $d81
+000D02 39ab5ed9fa51                     ? move.w     $5ed9(a3), $51(a4, a7.l)
+000D08 fe7d                             ? dc.b       $fe,$7d
+000D0A c1f86388                         ? muls.w     $6388.w, d0
+000D0E 1fd1                             ? dc.b       $1f,$d1
+000D10 dfce                             ? adda.l     a6, a7
+000D12 da84                             ? add.l      d4, d5
+000D14 5013                             ? addq.b     #$8, (a3)
+000D16 47f523febbf0c5a5                 ? lea.l      ([$bbf0c5a5]), a3
+000D1E 3a91                             ? move.w     (a1), (a5)
+000D20 fd45                             ? dc.b       $fd,$45
+000D22 cafb5921e04f                     ? mulu.w     ([$ed73, pc, d5.l]), d5
+000D28 6fad                             ? ble.b      $cd7
+000D2A 3fb9b5281083227e                 ? move.w     $b5281083.l, $7e(a7, d2.w)
+000D32 5601                             ? addq.b     #$3, d1
+000D34 f813                             ? dc.b       $f8,$13
+000D36 37eb                             ? dc.b       $37,$eb
+000D38 47f3272847b5                     ? lea.l      $47b5(a3, d2.w * 8), a3
+000D3E 4280                             ? clr.l      d0
+000D40 50fb                             ? dc.b       $50,$fb
+000D42 91ff                             ? dc.b       $91,$ff
+000D44 5d7831a8                         ? subq.w     #$6, $31a8.w
+000D48 4e74                             ? dc.b       $4e,$74
+000D4A 7f91                             ? dc.b       $7f,$91
+000D4C 723f                             ? moveq      #$3f, d1
+000D4E 2b04                             ? move.l     d4, -(a5)
+000D50 fcfd                             ? dc.b       $fc,$fd
+000D52 a8fe                             ? dc.b       $a8,$fe
+000D54 1e4c                             ? dc.b       $1e,$4c
+000D56 a3a9                             ? dc.b       $a3,$a9
+000D58 d2ce                             ? adda.w     a6, a1
+000D5A fa59                             ? dc.b       $fa,$59
+000D5C 03e0                             ? bset.b     d1, -(a0)
+000D5E 4f52                             ? dc.b       $4f,$52
+000D60 fa33                             ? dc.b       $fa,$33
+000D62 fab3                             ? dc.b       $fa,$b3
+000D64 4c4f                             ? dc.b       $4c,$4f
+000D66 0cd0                             ? dc.b       $0c,$d0
+000D68 16e5                             ? move.b     -(a5), (a3)+
+000D6A 38d5                             ? move.w     (a5), (a4)+
+000D6C 8ffc2ef6                         ? divs.w     #$2ef6, d7
+000D70 2f94ed45                         ? move.l     (a4), ([a7])
+000D74 2aff                             ? dc.b       $2a,$ff
+000D76 7e56                             ? moveq      #$56, d7
+000D78 08f8                             ? dc.b       $08,$f8
+000D7A 0b8af557                         ? movep.w    d5, -$aa9(a2)
+000D7E b919                             ? eor.b      d4, (a1)+
+000D80 14d1                             ? move.b     (a1), (a2)+
+000D82 62fa                             ? bhi.b      $d7e
+000D84 5905                             ? subq.b     #$4, d5
+000D86 e04f                             ? lsr.w      #$8, d7
+000D88 30b51fcd                         ? move.w     ([]), (a0)
+000D8C 4c64                             ? dc.b       $4c,$64
+000D8E 4776                             ? dc.b       $47,$76
+000D90 df93                             ? add.l      d7, (a3)
+000D92 46a1                             ? not.l      -(a1)
+000D94 24743ff22efe6f4cf217             ? movea.l    ([$2efe6f4c], $f217), a2
+000D9E a9f8                             ? dc.b       $a9,$f8
+000DA0 fb59                             ? dc.b       $fb,$59
+000DA2 21e08f03                         ? move.l     -(a0), $8f03.w
+000DA6 da9f                             ? add.l      (a7)+, d5
+000DA8 553c                             ? dc.b       $55,$3c
+000DAA a2f6                             ? dc.b       $a2,$f6
+000DAC b336c0df                         ? eor.b      d1, -$21(a6, a4.w)
+000DB0 8f4c                             ? dc.b       $8f,$4c
+000DB2 546df564                         ? addq.w     #$2, -$a9c(a5)
+000DB6 f147                             ? dc.b       $f1,$47
+000DB8 fb91                             ? dc.b       $fb,$91
+000DBA ef22                             ? asl.b      d7, d2
+000DBC 00fe                             ? dc.b       $00,$fe
+000DBE c624                             ? and.b      -(a4), d3
+000DC0 7f91                             ? dc.b       $7f,$91
+000DC2 8abf                             ? dc.b       $8a,$bf
+000DC4 9f95                             ? sub.l      d7, (a5)
+000DC6 02fe                             ? dc.b       $02,$fe
+000DC8 6853                             ? bvc.b      $e1d
+000DCA fdfb                             ? dc.b       $fd,$fb
+000DCC 59fd                             ? dc.b       $59,$fd
+000DCE ef3f                             ? rol.b      d7, d7
+000DD0 a5bf                             ? dc.b       $a5,$bf
+000DD2 1f39e46902d2                     ? move.b     $e46902d2.l, -(a7)
+000DD8 3bf7                             ? dc.b       $3b,$f7
+000DDA a3fc                             ? dc.b       $a3,$fc
+000DDC bbb0bf18                         ? eor.l      d5, (a0, a3.l * 8)
+000DE0 56ff                             ? dc.b       $56,$ff
+000DE2 7ed6                             ? moveq      #$d6, d7
+000DE4 09f83393                         ? bset.b     d4, $3393.w
+000DE8 7f3f                             ? dc.b       $7f,$3f
+000DEA ebff                             ? dc.b       $eb,$ff
+000DEC 7d46                             ? dc.b       $7d,$46
+000DEE faa3                             ? dc.b       $fa,$a3
+000DF0 07cb9f28                         ? movep.l    d3, -$60d8(a3)
+000DF4 59fe                             ? dc.b       $59,$fe
+000DF6 7c74                             ? moveq      #$74, d6
+000DF8 037f                             ? dc.b       $03,$7f
+000DFA 3fab06fc7dc6                     ? move.w     $6fc(a3), ([])
+000E00 fafb                             ? dc.b       $fa,$fb
+000E02 06f3                             ? dc.b       $06,$f3
+000E04 9f8f                             ? subx.l     -(a7), -(a7)
+000E06 d0e0                             ? adda.w     -(a0), a0
+000E08 ef33                             ? roxl.b     d7, d3
+000E0A d6df                             ? adda.w     (a7)+, a3
+000E0C 17f4                             ? dc.b       $17,$f4
+000E0E 3f8032f8                         ? move.w     d0, -$8(a7, d3.w)
+000E12 fb91                             ? dc.b       $fb,$91
+000E14 fb96                             ? dc.b       $fb,$96
+000E16 7edf                             ? moveq      #$df, d7
+000E18 e0fe                             ? dc.b       $e0,$fe
+000E1A cbd3                             ? muls.w     (a3), d5
+000E1C 007f                             ? dc.b       $00,$7f
+000E1E 77aa                             ? dc.b       $77,$aa
+000E20 3f21                             ? move.w     -(a1), -(a7)
+000E22 05f007238f91fc7f1cf6             ? bset.b     d2, ([$8f91, a0, d0.w * 8], $fc7f1cf6)
+000E2C 5722                             ? subq.b     #$3, -(a2)
+000E2E df3f                             ? dc.b       $df,$3f
+000E30 b4fd                             ? dc.b       $b4,$fd
+000E32 573f                             ? dc.b       $57,$3f
+000E34 2a80                             ? move.l     d0, (a5)
+000E36 3f26                             ? move.w     -(a6), -(a7)
+000E38 c49e                             ? and.l      (a6)+, d2
+000E3A c5bf                             ? dc.b       $c5,$bf
+000E3C cf88                             ? exg.l      d7, a0
+000E3E 007f                             ? dc.b       $00,$7f
+000E40 1864                             ? dc.b       $18,$64
+000E42 01f8bb4b                         ? bset.b     d0, $bb4b.w
+000E46 3e50                             ? movea.w    (a0), a7
+000E48 f9cb                             ? dc.b       $f9,$cb
+000E4A 30fc0bb0                         ? move.w     #$bb0, (a0)+
+000E4E fbfb                             ? dc.b       $fb,$fb
+000E50 82f31797f6fd8800                 ? divu.w     ([], d1.w * 8, $f6fd8800), d1
+000E58 fe58                             ? dc.b       $fe,$58
+000E5A e300                             ? asl.b      #$1, d0
+000E5C fc7d                             ? dc.b       $fc,$7d
+000E5E cbfe                             ? dc.b       $cb,$fe
+000E60 db71e52189b9                     ? add.w      d5, ([$89b9, a1, a6.w * 4])
+000E66 aec1                             ? dc.b       $ae,$c1
+000E68 adc4                             ? dc.b       $ad,$c4
+000E6A bf51                             ? eor.w      d7, (a1)
+000E6C f84e                             ? dc.b       $f8,$4e
+000E6E f67e                             ? dc.b       $f6,$7e
+000E70 417d                             ? dc.b       $41,$7d
+000E72 cbfe                             ? dc.b       $cb,$fe
+000E74 0b53                             ? bchg.b     d5, (a3)
+000E76 fd2d                             ? dc.b       $fd,$2d
+000E78 e10b                             ? lsl.b      #$8, d3
+000E7A 2a16                             ? move.l     (a6), d5
+000E7C f982                             ? dc.b       $f9,$82
+000E7E 4eaa2580                         ? jsr        $2580(a2)
+000E82 bffae9b9                         ? cmpa.l     $fffff83d(pc), a7
+000E86 43c1                             ? dc.b       $43,$c1
+000E88 9fb72edd                         ? sub.l      d7, -$23(a7, d2.l)
+000E8C 8fecbd35                         ? divs.w     -$42cb(a4), d7
+000E90 f9d6                             ? dc.b       $f9,$d6
+000E92 7dcb                             ? dc.b       $7d,$cb
+000E94 fedb                             ? dc.b       $fe,$db
+000E96 71e5                             ? dc.b       $71,$e5
+000E98 2131483f                         ? move.l     $3f(a1, d4.l), -(a0)
+000E9C da3f                             ? dc.b       $da,$3f
+000E9E 9851                             ? sub.w      (a1), d4
+000EA0 6e16                             ? bgt.b      $eb8
+000EA2 8415                             ? or.b       (a5), d2
+000EA4 482fc37c                         ? nbcd.b     -$3c84(a7)
+000EA8 5a50                             ? addq.w     #$5, (a0)
+000EAA 3fd2                             ? dc.b       $3f,$d2
+000EAC 46bf                             ? dc.b       $46,$bf
+000EAE 3ad2                             ? move.w     (a2), (a5)+
+000EB0 3facbf44d5ff7ee4e0cf             ? move.w     -$40bc(a4), ([$7ee4e0cf])
+000EBA d6a5                             ? add.l      -(a5), d3
+000EBC b58e                             ? cmpm.l     (a6)+, (a2)+
+000EBE 1fb9f7d67dcbf72df5cf             ? move.b     $f7d67dcb.l, ([$f5cf, a7], a7.w * 8)
+000EC8 cdf5c45c                         ? muls.w     $5c(a5, a4.w), d6
+000ECC fb91                             ? dc.b       $fb,$91
+000ECE fe46                             ? dc.b       $fe,$46
+000ED0 558b                             ? subq.l     #$2, a3
+000ED2 2f18                             ? move.l     (a0)+, -(a7)
+000ED4 017f                             ? dc.b       $01,$7f
+000ED6 14f12f15                         ? move.b     ([a1], d2.l * 8), (a2)+
+000EDA e8da                             ? dc.b       $e8,$da
+000EDC f423                             ? dc.b       $f4,$23
+000EDE df47                             ? addx.w     d7, d7
+000EE0 cb7f                             ? dc.b       $cb,$7f
+000EE2 3f7219a34c12570aa075fcc8         ? move.w     ([$4c12, d1.l], $570aa075), -$338(a7)
+000EEE bdb78e46                         ? eor.l      d6, $46(a7, a0.l)
+000EF2 f62d                             ? dc.b       $f6,$2d
+000EF4 fbcf                             ? dc.b       $fb,$cf
+000EF6 cd753ff20fbfcffc503f             ? and.w      d6, ([$fbfcffc], $503f)
+000F00 2efe                             ? dc.b       $2e,$fe
+000F02 aca4                             ? dc.b       $ac,$a4
+000F04 4cf5b88fe3f6bfce503f             ? movem.l    ([$bfce503f]), d0-d3/d7/a3-a5/a7
+000F0E 72d5                             ? moveq      #$d5, d1
+000F10 a73f                             ? dc.b       $a7,$3f
+000F12 f3fb                             ? dc.b       $f3,$fb
+000F14 06ef                             ? dc.b       $06,$ef
+000F16 df8f                             ? addx.l     -(a7), -(a7)
+000F18 7c33                             ? moveq      #$33, d6
+000F1A c89e                             ? and.l      (a6)+, d4
+000F1C 4c64                             ? dc.b       $4c,$64
+000F1E 59ef90f5                         ? svs.b      -$6f0b(a7)
+000F22 2317                             ? move.l     (a7), -(a1)
+000F24 4479504c72df                     ? neg.w      $504c72df.l
+000F2A 52ff                             ? dc.b       $52,$ff
+000F2C 365b                             ? movea.w    (a3)+, a3
+000F2E af0f                             ? dc.b       $af,$0f
+000F30 f5fd                             ? dc.b       $f5,$fd
+000F32 c8fe                             ? dc.b       $c8,$fe
+000F34 bea0                             ? cmp.l      -(a0), d7
+000F36 f72d                             ? dc.b       $f7,$2d
+000F38 bfee513b                         ? cmpa.l     $513b(a6), a7
+000F3C f523                             ? dc.b       $f5,$23
+000F3E ef5b                             ? rol.w      #$7, d3
+000F40 faf7                             ? dc.b       $fa,$f7
+000F42 057d                             ? dc.b       $05,$7d
+000F44 0554                             ? bchg.b     d2, (a4)
+000F46 9f7e                             ? dc.b       $9f,$7e
+000F48 e4fb                             ? dc.b       $e4,$fb
+000F4A 06fb                             ? dc.b       $06,$fb
+000F4C df8f                             ? addx.l     -(a7), -(a7)
+000F4E 9463                             ? sub.w      -(a3), d2
+000F50 aa1d                             ? dc.b       $aa,$1d
+000F52 e350                             ? roxl.w     #$1, d0
+000F54 6367                             ? bls.b      $fbd
+000F56 fdc8                             ? dc.b       $fd,$c8
+000F58 fd9c                             ? dc.b       $fd,$9c
+000F5A aea1                             ? dc.b       $ae,$a1
+000F5C 68a4                             ? bvc.b      $f02
+000F5E 6fd9                             ? ble.b      $f39
+000F60 7f00                             ? dc.b       $7f,$00
+000F62 da2c1b60                         ? add.b      $1b60(a4), d5
+000F66 d48f                             ? add.l      a7, d2
+000F68 f2ef                             ? dc.b       $f2,$ef
+000F6A 461e                             ? not.b      (a6)+
+000F6C 8491                             ? or.l       (a1), d2
+000F6E b1ecb161                         ? cmpa.l     -$4e9f(a4), a0
+000F72 9d7e                             ? dc.b       $9d,$7e
+000F74 644d                             ? bcc.b      $fc3
+000F76 e347                             ? asl.w      #$1, d7
+000F78 f8f7                             ? dc.b       $f8,$f7
+000F7A 057d                             ? dc.b       $05,$7d
+000F7C 0554                             ? bchg.b     d2, (a4)
+000F7E 9f7e                             ? dc.b       $9f,$7e
+000F80 e4fb                             ? dc.b       $e4,$fb
+000F82 06f3                             ? dc.b       $06,$f3
+000F84 5f05                             ? subq.b     #$7, d5
+000F86 d4bbf41e                         ? add.l      $fa6(pc, a7.w), d2
+000F8A 50719d9d                         ? addq.w     #$8, ([], a1.l * 4)
+000F8E 49d9                             ? dc.b       $49,$d9
+000F90 d98c                             ? addx.l     -(a4), -(a4)
+000F92 6b68                             ? bmi.b      $ffc
+000F94 dff2ff0c                         ? adda.l     (a2, a7.l * 8), a7
+000F98 e053                             ? roxr.w     #$8, d3
+000F9A 7541                             ? dc.b       $75,$41
+000F9C f67e                             ? dc.b       $f6,$7e
+000F9E 840a                             ? dc.b       $84,$0a
+000FA0 7fd3                             ? dc.b       $7f,$d3
+000FA2 5ffb                             ? dc.b       $5f,$fb
+000FA4 91a4                             ? sub.l      d0, -(a4)
+000FA6 a1d7                             ? dc.b       $a1,$d7
+000FA8 3d6c1a88f523                     ? move.w     $1a88(a4), -$add(a6)
+000FAE d7347e84                         ? add.b      d3, -$7c(a4, d7.l)
+000FB2 af7f                             ? dc.b       $af,$7f
+000FB4 0b4f4d48                         ? movep.l    $4d48(a7), d5
+000FB8 811c                             ? or.b       d0, (a4)+
+000FBA c5fa91df                         ? muls.w     $ffffa19b(pc), d2
+000FBE 07aa20f3                         ? bclr.b     d3, $20f3(a2)
+000FC2 f781                             ? dc.b       $f7,$81
+000FC4 3a86                             ? move.w     d6, (a5)
+000FC6 997f                             ? dc.b       $99,$7f
+000FC8 4caabf6ff5df                     ? movem.w    -$a21(a2), d0-d3/d5-d6/a0-a5/a7
+000FCE c7f8912e                         ? muls.w     $912e.w, d3
+000FD2 c8de                             ? mulu.w     (a6)+, d4
+000FD4 8ff24f2d2eff                     ? divs.w     ([$2eff, a2], d4.l * 8), d7
+000FDA 03c2                             ? bset.b     d1, d2
+000FDC cacd                             ? dc.b       $ca,$cd
+000FDE c33a                             ? dc.b       $c3,$3a
+000FE0 f723                             ? dc.b       $f7,$23
+000FE2 51c5                             ? sf.b       d5
+000FE4 8ff2fc6f                         ? divs.w     $6f(a2, a7.l), d7
+000FE8 e97c                             ? rol.w      d4, d4
+000FEA f823                             ? dc.b       $f8,$23
+000FEC d738ed47                         ? add.b      d3, $ed47.w
+000FF0 c47e                             ? dc.b       $c4,$7e
+000FF2 7553                             ? dc.b       $75,$53
+000FF4 e382                             ? asl.l      #$1, d2
+000FF6 7e1f                             ? moveq      #$1f, d7
+000FF8 a8f3                             ? dc.b       $a8,$f3
+000FFA d101                             ? addx.b     d1, d0
+000FFC fcbd                             ? dc.b       $fc,$bd
+000FFE 4ffb63e2f38aba20                 ? lea.l      ([$1038a], $ba20), a7
+001006 fbfd                             ? dc.b       $fb,$fd
+001008 28ff                             ? dc.b       $28,$ff
+00100A 772c                             ? dc.b       $77,$2c
+00100C 2f3f                             ? dc.b       $2f,$3f
+00100E 1284                             ? move.b     d4, (a1)
+001010 c8cc                             ? dc.b       $c8,$cc
+001012 df8f                             ? addx.l     -(a7), -(a7)
+001014 4415                             ? neg.b      (a5)
+001016 3fd2                             ? dc.b       $3f,$d2
+001018 c777c4bf                         ? and.w      d3, -$41(a7, a4.w)
+00101C ff48                             ? dc.b       $ff,$48
+00101E ff64                             ? dc.b       $ff,$64
+001020 5e04                             ? addq.b     #$7, d4
+001022 53c6                             ? sls.b      d6
+001024 9be1                             ? suba.l     -(a1), a5
+001026 82fa8c1f                         ? divu.w     $ffff9c47(pc), d1
+00102A f0f7                             ? dc.b       $f0,$f7
+00102C 2377418ebf3e804a                 ? move.l     ([], d4.w, $bf3e), -$7fb6(a1)
+001034 fa63                             ? dc.b       $fa,$63
+001036 0f42                             ? bchg.b     d7, d2
+001038 bc51                             ? cmp.w      (a1), d6
+00103A 9c0a                             ? dc.b       $9c,$0a
+00103C c2a4                             ? and.l      -(a4), d1
+00103E d0f9e30d4bfe                     ? adda.w     $e30d4bfe.l, a0
+001044 ccb454d2                         ? and.l      -$2e(a4, d5.w), d6
+001048 5f05                             ? subq.b     #$7, d5
+00104A 1889                             ? dc.b       $18,$89
+00104C 6836                             ? bvc.b      $1084
+00104E 2bf0                             ? dc.b       $2b,$f0
+001050 64a7                             ? bcc.b      $ff9
+001052 f723                             ? dc.b       $f7,$23
+001054 734d                             ? dc.b       $73,$4d
+001056 8d0baafc                         ? sbcd       -(a3), -(a6), #$aafc
+00105A 9245                             ? sub.w      d5, d1
+00105C 6cff                             ? dc.b       $6c,$ff
+00105E 9001                             ? sub.b      d1, d0
+001060 fe0c                             ? dc.b       $fe,$0c
+001062 3c4c                             ? movea.w    a4, a6
+001064 d7c5                             ? adda.l     d5, a3
+001066 b326                             ? eor.b      d1, -(a6)
+001068 05f6fa70                         ? bset.b     d2, $70(a6, a7.l)
+00106C f985                             ? dc.b       $f9,$85
+00106E ba20                             ? cmp.b      -(a0), d5
+001070 4c5b                             ? dc.b       $4c,$5b
+001072 2cd1                             ? move.l     (a1), (a6)+
+001074 7fdf                             ? dc.b       $7f,$df
+001076 2ab0a4c8                         ? move.l     -$38(a0, a2.w), (a5)
+00107A df11                             ? add.b      d7, (a1)
+00107C 7b7f                             ? dc.b       $7b,$7f
+00107E 0a4115e9                         ? eori.w     #$15e9, d1
+001082 ff6f                             ? dc.b       $ff,$6f
+001084 01f49e55                         ? bset.b     d0, $55(a4, a1.l)
+001088 dd8c                             ? addx.l     -(a4), -(a6)
+00108A 5dd6                             ? slt.b      (a6)
+00108C ebfd                             ? dc.b       $eb,$fd
+00108E c85c                             ? and.w      (a4)+, d4
+001090 530b                             ? dc.b       $53,$0b
+001092 46cc                             ? dc.b       $46,$cc
+001094 60d6                             ? bra.b      $106c
+001096 547f                             ? dc.b       $54,$7f
+001098 4600                             ? not.b      d0
+00109A 7f22                             ? dc.b       $7f,$22
+00109C af8f                             ? dc.b       $af,$8f
+00109E c1c3                             ? muls.w     d3, d0
+0010A0 083b                             ? dc.b       $08,$3b
+0010A2 c2d4                             ? mulu.w     (a4), d1
+0010A4 2214                             ? move.l     (a4), d1
+0010A6 7fb4                             ? dc.b       $7f,$b4
+0010A8 aaeb                             ? dc.b       $aa,$eb
+0010AA 184b                             ? dc.b       $18,$4b
+0010AC 607f                             ? bra.b      $112d
+0010AE 9b84                             ? subx.l     d4, d5
+0010B0 fe64                             ? dc.b       $fe,$64
+0010B2 46f1a4b8                         ? move.w     -$48(a1, a2.w), sr
+0010B6 6248                             ? bhi.b      $1100
+0010B8 7fc7                             ? dc.b       $7f,$c7
+0010BA d044                             ? add.w      d4, d0
+0010BC c71e                             ? and.b      d3, (a6)+
+0010BE 65e9                             ? bcs.b      $10a9
+0010C0 f66f                             ? dc.b       $f6,$6f
+0010C2 01f474bd                         ? bset.b     d0, -$43(a4, d7.w)
+0010C6 677d                             ? beq.b      $1145
+0010C8 3eaef723                         ? move.w     -$8dd(a6), (a7)
+0010CC 0538c054                         ? btst.l     d2, $c054.w
+0010D0 aca9                             ? dc.b       $ac,$a9
+0010D2 fd68                             ? dc.b       $fd,$68
+0010D4 00fe                             ? dc.b       $00,$fe
+0010D6 3422                             ? move.w     -(a2), d2
+0010D8 aff7                             ? dc.b       $af,$f7
+0010DA 2d46f75b                         ? move.l     d6, -$8a5(a6)
+0010DE 15f0                             ? dc.b       $15,$f0
+0010E0 c7349ebf                         ? and.b      d3, -$41(a4, a1.l)
+0010E4 0921                             ? btst.l     d4, -(a1)
+0010E6 c05f                             ? and.w      (a7)+, d0
+0010E8 01f4fa22                         ? bset.b     d0, $22(a4, a7.l)
+0010EC 633c                             ? bls.b      $112a
+0010EE 7f3f                             ? dc.b       $7f,$3f
+0010F0 7201                             ? moveq      #$1, d1
+0010F2 669b                             ? bne.b      $108f
+0010F4 2a1b                             ? move.l     (a3)+, d5
+0010F6 6c3f                             ? bge.b      $1137
+0010F8 1a80                             ? move.b     d0, (a5)
+0010FA bfd7                             ? cmpa.l     (a7), a7
+0010FC 698e                             ? bvs.b      $108c
+0010FE af31                             ? dc.b       $af,$31
+001100 67d8                             ? beq.b      $10da
+001102 1ff9                             ? dc.b       $1f,$f9
+001104 70a4                             ? moveq      #$a4, d0
+001106 1f35c1df                         ? move.b     ([]), -(a7)
+00110A 48eb225b79b4                     ? movem.l    d0-d1/d3-d4/d6/a1/a5, $79b4(a3)
+001110 f6a3                             ? dc.b       $f6,$a3
+001112 01f87b9b                         ? bset.b     d0, $7b9b.w
+001116 2a9d                             ? move.l     (a5)+, (a5)
+001118 0a96c689fcc8                     ? eori.l     #$c689fcc8, (a6)
+00111E f7fb                             ? dc.b       $f7,$fb
+001120 bcea474d                         ? cmpa.w     $474d(a2), a6
+001124 f077                             ? dc.b       $f0,$77
+001126 19698da33532                     ? move.b     -$725d(a1), $3532(a4)
+00112C d49a                             ? add.l      (a2)+, d2
+00112E 04c0                             ? dc.b       $04,$c0
+001130 df97                             ? add.l      d7, (a7)
+001132 99c8                             ? suba.l     a0, a4
+001134 2bef                             ? dc.b       $2b,$ef
+001136 570c                             ? dc.b       $57,$0c
+001138 7c5a                             ? moveq      #$5a, d6
+00113A c23a32a9                         ? and.b      $43e5(pc), d1
+00113E 1f39c15f65a4                     ? move.b     $c15f65a4.l, -(a7)
+001144 35d6                             ? dc.b       $35,$d6
+001146 68c7                             ? bvc.b      $110f
+001148 a71f                             ? dc.b       $a7,$1f
+00114A 09c0                             ? bset.b     d4, d0
+00114C df97                             ? add.l      d7, (a7)
+00114E 59da                             ? svs.b      (a2)+
+001150 140b                             ? dc.b       $14,$0b
+001152 f4c3                             ? dc.b       $f4,$c3
+001154 7e7d                             ? moveq      #$7d, d7
+001156 1152803f                         ? move.b     (a2), -$7fc1(a0)
+00115A b2300afc                         ? cmp.b      -$4(a0, d0.l), d1
+00115E 7daa                             ? dc.b       $7d,$aa
+001160 1ee86a57                         ? move.b     $6a57(a0), (a7)+
+001164 affb                             ? dc.b       $af,$fb
+001166 9107                             ? subx.b     d7, d0
+001168 7507                             ? dc.b       $75,$07
+00116A f017                             ? dc.b       $f0,$17
+00116C 2c1f                             ? move.l     (a7)+, d6
+00116E 66ea                             ? bne.b      $115a
+001170 7da0                             ? dc.b       $7d,$a0
+001172 0e00                             ? dc.b       $0e,$00
+001174 08fe                             ? dc.b       $08,$fe
+001176 46a6                             ? not.l      -(a6)
+001178 fda7                             ? dc.b       $fd,$a7
+00117A ceb21501                         ? and.l      ([a2, d1.w * 4]), d7
+00117E ef51                             ? roxl.w     #$7, d1
+001180 e4d1                             ? roxr.w     (a1)
+001182 be52                             ? cmp.w      (a2), d7
+001184 04f8                             ? dc.b       $04,$f8
+001186 6381                             ? bls.b      $1109
+001188 f9f7                             ? dc.b       $f9,$f7
+00118A 0db6e6d7                         ? bclr.b     d6, -$29(a6, a6.w)
+00118E 03d0                             ? bset.b     d1, (a0)
+001190 81bf                             ? dc.b       $81,$bf
+001192 6ab3                             ? bpl.b      $1147
+001194 9f4f                             ? subx.w     -(a7), -(a7)
+001196 08ba                             ? dc.b       $08,$ba
+001198 ba26                             ? cmp.b      -(a6), d5
+00119A 56bf                             ? dc.b       $56,$bf
+00119C 5181                             ? subq.l     #$8, d1
+00119E abbe                             ? dc.b       $ab,$be
+0011A0 5204                             ? addq.b     #$1, d4
+0011A2 f8fb                             ? dc.b       $f8,$fb
+0011A4 9116                             ? sub.b      d0, (a6)
+0011A6 fc7f                             ? dc.b       $fc,$7f
+0011A8 c58a                             ? exg.l      d2, a2
+0011AA 4a42                             ? tst.w      d2
+0011AC 7f3f                             ? dc.b       $7f,$3f
+0011AE 725f                             ? moveq      #$5f, d1
+0011B0 e900                             ? asl.b      #$4, d0
+0011B2 fcfd                             ? dc.b       $fc,$fd
+0011B4 80b3e0ef                         ? or.l       -$11(a3, a6.w), d0
+0011B8 a3f5                             ? dc.b       $a3,$f5
+0011BA bfaf7400                         ? eor.l      d7, $7400(a7)
+0011BE fe7e                             ? dc.b       $fe,$7e
+0011C0 5400                             ? addq.b     #$2, d0
+0011C2 7f7c                             ? dc.b       $7f,$7c
+0011C4 af0e                             ? dc.b       $af,$0e
+0011C6 fc7d                             ? dc.b       $fc,$7d
+0011C8 b402                             ? cmp.b      d2, d2
+0011CA f0a7                             ? dc.b       $f0,$a7
+0011CC a41a                             ? dc.b       $a4,$1a
+0011CE 15b7f991a6f7                     ? move.b     ([, a7.l]), -$9(a2, a2.w)
+0011D4 ed04                             ? asl.b      #$6, d4
+0011D6 8a14                             ? or.b       (a4), d5
+0011D8 80f02304                         ? divu.w     (a0, d2.w * 2), d0
+0011DC f8cb                             ? dc.b       $f8,$cb
+0011DE 926f7a3d                         ? sub.w      $7a3d(a7), d1
+0011E2 0d49a42a                         ? movep.l    -$5bd6(a1), d6
+0011E6 0172a0ca                         ? bchg.b     d0, -$36(a2, a2.w)
+0011EA 26772a11                         ? movea.l    $11(a7, d2.l), a3
+0011EE 50fd                             ? dc.b       $50,$fd
+0011F0 a804                             ? dc.b       $a8,$04
+0011F2 febe                             ? dc.b       $fe,$be
+0011F4 a0ff                             ? dc.b       $a0,$ff
+0011F6 7d0d                             ? dc.b       $7d,$0d
+0011F8 01a8b81f                         ? bclr.b     d0, -$47e1(a0)
+0011FC f9f4                             ? dc.b       $f9,$f4
+0011FE fec8                             ? dc.b       $fe,$c8
+001200 3123                             ? move.w     -(a3), -(a0)
+001202 3f3a803f                         ? move.w     $ffff9243(pc), -(a7)
+001206 8548                             ? dc.b       $85,$48
+001208 9024                             ? sub.b      -(a4), d0
+00120A 54d1                             ? scc.b      (a1)
+00120C a962                             ? dc.b       $a9,$62
+00120E 9064                             ? sub.w      -(a4), d0
+001210 2e49                             ? movea.l    a1, a7
+001212 e5e1                             ? roxl.w     -(a1)
+001214 0c999ede8f42                     ? cmpi.l     #$9ede8f42, (a1)+
+00121A e0efa3ed                         ? asr.w      -$5c13(a7)
+00121E 3f06                             ? move.w     d6, -(a7)
+001220 3d40c591                         ? move.w     d0, -$3a6f(a6)
+001224 4fc9                             ? dc.b       $4f,$c9
+001226 04808a509345                     ? subi.l     #$8a509345, d0
+00122C ed47                             ? asl.w      #$6, d7
+00122E 06f0                             ? dc.b       $06,$f0
+001230 9725                             ? sub.b      d3, -(a5)
+001232 0580                             ? bclr.b     d2, d0
+001234 95b4d528fc4a                     ? sub.l      d2, $fc4a(a4, a5.w * 4)
+00123A ff4a                             ? dc.b       $ff,$4a
+00123C c4cb                             ? dc.b       $c4,$cb
+00123E e4a9                             ? lsr.l      d2, d1
+001240 c6a91ff1                         ? and.l      $1ff1(a1), d3
+001244 c0df                             ? mulu.w     (a7)+, d0
+001246 837e                             ? dc.b       $83,$7e
+001248 547f                             ? dc.b       $54,$7f
+00124A 45a8fd68                         ? chk.w      -$298(a0), d2
+00124E 01fe                             ? dc.b       $01,$fe
+001250 ccfe                             ? dc.b       $cc,$fe
+001252 c8aca4a4                         ? and.l      -$5b5c(a4), d4
+001256 a416                             ? dc.b       $a4,$16
+001258 2480                             ? move.l     d0, (a2)
+00125A a0e4                             ? dc.b       $a0,$e4
+00125C e162                             ? asl.w      d0, d2
+00125E 284f                             ? movea.l    a7, a4
+001260 fb91                             ? dc.b       $fb,$91
+001262 0efc                             ? dc.b       $0e,$fc
+001264 29a9a2a2d354                     ? move.l     -$5d5e(a1), (a4, invalid.w)
+00126A 3f3200a6                         ? move.w     -$5a(a2, d0.w), -(a7)
+00126E 5039822c6a3f                     ? addq.b     #$8, $822c6a3f.l
+001274 3280                             ? move.w     d0, (a1)
+001276 6cbf                             ? bge.b      $1237
+001278 469a                             ? not.l      (a2)+
+00127A 0048                             ? dc.b       $00,$48
+00127C a822                             ? dc.b       $a8,$22
+00127E 833a                             ? dc.b       $83,$3a
+001280 8065                             ? or.w       -(a5), d0
+001282 c4ea0066                         ? mulu.w     $66(a2), d2
+001286 4695                             ? not.l      (a5)
+001288 b9a5                             ? eor.l      d4, -(a5)
+00128A fd68                             ? dc.b       $fd,$68
+00128C 04fe                             ? dc.b       $04,$fe
+00128E 74ce                             ? moveq      #$ce, d2
+001290 ff78                             ? dc.b       $ff,$78
+001292 4f54                             ? dc.b       $4f,$54
+001294 cc01                             ? and.b      d1, d6
+001296 c6a94704                         ? and.l      $4704(a1), d3
+00129A 8027                             ? or.b       -(a7), d0
+00129C 3a02                             ? move.w     d2, d5
+00129E 9f94                             ? sub.l      d7, (a4)
+0012A0 99f48dabf9f7693e0300             ? suba.l     ([$f9f7, a0.l * 4], $693e0300), a4
+0012AA 7848                             ? moveq      #$48, d4
+0012AC 1c34400f                         ? move.b     $f(a4, d4.w), d6
+0012B0 aa00                             ? dc.b       $aa,$00
+0012B2 0d303fe4ccfb                     ? btst.l     d6, $ccfb(invalid.w)
+0012B8 5108                             ? dc.b       $51,$08
+0012BA fc31                             ? dc.b       $fc,$31
+0012BC d9fe                             ? dc.b       $d9,$fe
+0012BE 29a5f6f7                         ? move.l     -(a5), -$9(a4, a7.w)
+0012C2 95de                             ? suba.l     (a6)+, a2
+0012C4 1f87e5df                         ? move.b     d7, ([])
+0012C8 cf8a                             ? exg.l      d7, a2
+0012CA 047f                             ? dc.b       $04,$7f
+0012CC 4ff2ef2bf5803fff1408             ? lea.l      ([$f580, a2, a6.l * 8], $3fff1408), a7
+0012D6 fefe                             ? dc.b       $fe,$fe
+0012D8 cc79a5f8076e                     ? and.w      $a5f8076e.l, d6
+0012DE fa4a                             ? dc.b       $fa,$4a
+0012E0 09e0                             ? bset.b     d4, -(a0)
+0012E2 ef5b                             ? rol.w      #$7, d3
+0012E4 f788                             ? dc.b       $f7,$88
+0012E6 80f78f3c28f9b787                 ? divu.w     $28f9b787(a7, a0.l * 8), d0
+0012EE ff68                             ? dc.b       $ff,$68
+0012F0 67fe                             ? beq.b      $12f0
+0012F2 1d6afebee588                     ? move.b     -$142(a2), -$1a78(a6)
+0012F8 f747                             ? dc.b       $f7,$47
+0012FA f867                             ? dc.b       $f8,$67
+0012FC 62f4                             ? bhi.b      $12f2
+0012FE c761                             ? and.w      d3, -(a1)
+001300 f456                             ? dc.b       $f4,$56
+001302 5cce1f12                         ? dbge       d6, $3216
+001306 bac0                             ? cmpa.w     d0, a5
+001308 da7f                             ? dc.b       $da,$7f
+00130A 03d0                             ? bset.b     d1, (a0)
+00130C ddd8                             ? adda.l     (a0)+, a6
+00130E dfdf                             ? adda.l     (a7)+, a7
+001310 9200                             ? sub.b      d0, d1
+001312 fee2                             ? dc.b       $fe,$e2
+001314 4ca6                             ? dc.b       $4c,$a6
+001316 03cd5410                         ? movep.l    d1, $5410(a5)
+00131A 0562                             ? bchg.b     d2, -(a2)
+00131C 5a34fb9605f0                     ? addq.b     #$5, ([], a7.l * 2, $5f0)
+001322 0dad3780                         ? bclr.b     d6, $3780(a5)
+001326 ddfd                             ? dc.b       $dd,$fd
+001328 51fe                             ? dc.b       $51,$fe
+00132A cd4c                             ? exg.l      a6, a4
+00132C ef47                             ? asl.w      #$7, d7
+00132E f6c7                             ? dc.b       $f6,$c7
+001330 507f                             ? dc.b       $50,$7f
+001332 2691                             ? move.l     (a1), (a3)
+001334 fe38                             ? dc.b       $fe,$38
+001336 901f                             ? sub.b      (a7)+, d0
+001338 05c0                             ? bset.b     d2, d0
+00133A 5fabe40f                         ? subq.l     #$7, -$1bf1(a3)
+00133E 8af72d0341772e22                 ? divu.w     ([a7, d2.l * 4], $41772e22), d5
+001346 c9e6                             ? muls.w     -(a6), d4
+001348 404c                             ? dc.b       $40,$4c
+00134A 3f11                             ? move.w     (a1), -(a7)
+00134C 3f18                             ? move.w     (a0)+, -(a7)
+00134E e804                             ? asr.b      #$4, d4
+001350 06ef                             ? dc.b       $06,$ef
+001352 3d994c44                         ? move.w     (a1)+, $44(a6, d4.l)
+001356 4b3b                             ? dc.b       $4b,$3b
+001358 947e                             ? dc.b       $94,$7e
+00135A 7400                             ? moveq      #$0, d2
+00135C 7fff                             ? dc.b       $7f,$ff
+00135E 10ff                             ? dc.b       $10,$ff
+001360 be25                             ? cmp.b      -(a5), d7
+001362 01fc                             ? dc.b       $01,$fc
+001364 fdc3                             ? dc.b       $fd,$c3
+001366 fffa                             ? dc.b       $ff,$fa
+001368 6f1b                             ? ble.b      $1385
+00136A 20fe                             ? dc.b       $20,$fe
+00136C 4490                             ? neg.l      (a0)
+00136E 1f797b6706809a12                 ? move.b     $7b670680.l, -$65ee(a7)
+001376 9847                             ? sub.w      d7, d4
+001378 b6a0                             ? cmp.l      -(a0), d3
+00137A 301c                             ? move.w     (a4)+, d0
+00137C 0114                             ? btst.l     d0, (a4)
+00137E 06ef                             ? dc.b       $06,$ef
+001380 e30c                             ? lsl.b      #$1, d4
+001382 887e                             ? dc.b       $88,$7e
+001384 cf8c                             ? exg.l      d7, a4
+001386 e5fe                             ? dc.b       $e5,$fe
+001388 6100fcfd                         ? bsr.w      $1087
+00138C c8c9                             ? dc.b       $c8,$c9
+00138E 4bd3                             ? lea.l      (a3), a5
+001390 665f                             ? bne.b      $13f1
+001392 30fe                             ? dc.b       $30,$fe
+001394 18e8af23                         ? move.b     -$50dd(a0), (a4)+
+001398 8663                             ? or.w       -(a3), d3
+00139A fc74                             ? dc.b       $fc,$74
+00139C fd91                             ? dc.b       $fd,$91
+00139E ef77                             ? roxl.w     d7, d7
+0013A0 12a8b378                         ? move.b     -$4c88(a0), (a1)
+0013A4 8af217a476bf                     ? divu.w     $76bf(d1.w * 8), d5
+0013AA 022810440124                     ? andi.b     #$44, $124(a0)
+0013B0 e147                             ? asl.w      #$8, d7
+0013B2 bea5                             ? cmp.l      -(a5), d7
+0013B4 b87766bc                         ? cmp.w      -$44(a7, d6.w), d4
+0013B8 35768247c62a                     ? move.w     $47(a6, a0.w), -$39d6(a2)
+0013BE 6286                             ? bhi.b      $1346
+0013C0 21f9c1e028a51fa9                 ? move.l     $c1e028a5.l, $1fa9.w
+0013C8 4f92                             ? chk.w      (a2), d7
+0013CA 91e8e200                         ? suba.l     -$1e00(a0), a0
+0013CE da8f                             ? add.l      a7, d5
+0013D0 6468                             ? bcc.b      $143a
+0013D2 88af78f9                         ? or.l       $78f9(a7), d4
+0013D6 1f05                             ? move.b     d5, -(a7)
+0013D8 c0df                             ? mulu.w     (a7)+, d0
+0013DA b459                             ? cmp.w      (a1)+, d2
+0013DC 42fc                             ? dc.b       $42,$fc
+0013DE c88f                             ? dc.b       $c8,$8f
+0013E0 81fe                             ? dc.b       $81,$fe
+0013E2 c0f4fe82                         ? mulu.w     -$7e(a4, a7.l), d0
+0013E6 f5f7                             ? dc.b       $f5,$f7
+0013E8 2377f8e9bb13                     ? move.l     -$17(a7, a7.l), -$44ed(a1)
+0013EE 7f64                             ? dc.b       $7f,$64
+0013F0 7f47                             ? dc.b       $7f,$47
+0013F2 52cf050b                         ? dbhi       d7, $18ff
+0013F6 4745                             ? dc.b       $47,$45
+0013F8 01f9912fce44                     ? bset.b     d0, $912fce44.l
+0013FE 3898                             ? move.w     (a0)+, (a4)
+001400 4d89                             ? dc.b       $4d,$89
+001402 1215                             ? move.b     (a5), d1
+001404 94a0                             ? sub.l      -(a0), d2
+001406 f423                             ? dc.b       $f4,$23
+001408 f9a3                             ? dc.b       $f9,$a3
+00140A 943e                             ? dc.b       $94,$3e
+00140C cefa4246                         ? mulu.w     $5654(pc), d7
+001410 42a2                             ? clr.l      -(a2)
+001412 1f799626fbe4b7fe                 ? move.b     $9626fbe4.l, -$4802(a7)
+00141A 8f326d9e40fc                     ? or.b       d7, ([], d6.l * 4, $40fc)
+001420 c88f                             ? dc.b       $c8,$8f
+001422 c1e3                             ? muls.w     -(a3), d0
+001424 8bdf                             ? divs.w     (a7)+, d5
+001426 7399                             ? dc.b       $73,$99
+001428 a4cb                             ? dc.b       $a4,$cb
+00142A 3f494efa                         ? move.w     a1, $4efa(a7)
+00142E 915f                             ? sub.w      d0, (a7)+
+001430 0100                             ? btst.l     d0, d0
+001432 fbff                             ? dc.b       $fb,$ff
+001434 8ffc47f5                         ? divs.w     #$47f5, d7
+001438 4697                             ? not.l      (a7)
+00143A b281                             ? cmp.l      d1, d1
+00143C 509a                             ? addq.l     #$8, (a2)+
+00143E 2d483ff2                         ? move.l     a0, $3ff2(a6)
+001442 9941                             ? subx.w     d1, d4
+001444 0d58                             ? bchg.b     d6, (a0)+
+001446 a1b9                             ? dc.b       $a1,$b9
+001448 d951                             ? add.w      d4, (a1)
+00144A 871f                             ? or.b       d3, (a7)+
+00144C fcb9                             ? dc.b       $fc,$b9
+00144E 4c72                             ? dc.b       $4c,$72
+001450 94d2                             ? suba.w     (a2), a2
+001452 8fa4                             ? or.l       d7, -(a4)
+001454 27fd                             ? dc.b       $27,$fd
+001456 c8ff                             ? dc.b       $c8,$ff
+001458 fcfe                             ? dc.b       $fc,$fe
+00145A 96788877                         ? sub.w      $8877.w, d3
+00145E 7bef                             ? dc.b       $7b,$ef
+001460 bfe5                             ? cmpa.l     -(a5), a7
+001462 7f3f                             ? dc.b       $7f,$3f
+001464 b26913a3                         ? cmp.w      $13a3(a1), d1
+001468 d98f                             ? addx.l     -(a7), -(a4)
+00146A 7c0c                             ? moveq      #$c, d6
+00146C de8f                             ? add.l      a7, d7
+00146E 7c16                             ? moveq      #$16, d6
+001470 cd5c                             ? and.w      d6, (a4)+
+001472 6090                             ? bra.b      $1404
+001474 173f                             ? dc.b       $17,$3f
+001476 8abf                             ? dc.b       $8a,$bf
+001478 0c003ef1                         ? cmpi.b     #$f1, d0
+00147C a3fb                             ? dc.b       $a3,$fb
+00147E 9340                             ? subx.w     d0, d1
+001480 3090                             ? move.w     (a0), (a0)
+001482 3cf6a3f823908155                 ? move.w     $23908155(invalid.w), (a6)+
+00148A 4a77305b                         ? tst.w      $5b(a7, d3.w)
+00148E a762                             ? dc.b       $a7,$62
+001490 c87e                             ? dc.b       $c8,$7e
+001492 247f                             ? dc.b       $24,$7f
+001494 94d2                             ? suba.w     (a2), a2
+001496 8f54                             ? or.w       d7, (a4)
+001498 d18b                             ? addx.l     -(a3), -(a0)
+00149A 1f59e547                         ? move.b     (a1)+, -$1ab9(a7)
+00149E 3e4c                             ? movea.w    a4, a7
+0014A0 887bbfe5dff2                     ? or.w       ([$f494]), d4
+0014A6 bfdf                             ? cmpa.l     (a7)+, a7
+0014A8 a163                             ? dc.b       $a1,$63
+0014AA 7a88                             ? moveq      #$88, d5
+0014AC 4de9473e                         ? lea.l      $473e(a1), a6
+0014B0 061fc0f8                         ? addi.b     #$f8, (a7)+
+0014B4 914f                             ? subx.w     -(a7), -(a0)
+0014B6 15e0                             ? dc.b       $15,$e0
+0014B8 f432                             ? dc.b       $f4,$32
+0014BA ff08                             ? dc.b       $ff,$08
+0014BC 2f653f72                         ? move.l     -(a5), $3f72(a7)
+0014C0 6697                             ? bne.b      $1459
+0014C2 6b86                             ? bmi.b      $144a
+0014C4 68b6                             ? bvc.b      $147c
+0014C6 9bff                             ? dc.b       $9b,$ff
+0014C8 11fd                             ? dc.b       $11,$fd
+0014CA e181                             ? asl.l      #$8, d1
+0014CC 5ea2                             ? addq.l     #$7, -(a2)
+0014CE 402e8fc4                         ? negx.b     -$703c(a6)
+0014D2 a63f                             ? dc.b       $a6,$3f
+0014D4 f233                             ? dc.b       $f2,$33
+0014D6 c6d0                             ? mulu.w     (a0), d3
+0014D8 ad6c                             ? dc.b       $ad,$6c
+0014DA cf4f                             ? exg.l      a7, a7
+0014DC b8f4fccc                         ? cmpa.w     -$34(a4, a7.l), a4
+0014E0 e5df                             ? roxl.w     (a7)+
+0014E2 320c                             ? move.w     a4, d1
+0014E4 250c                             ? move.l     a4, -(a2)
+0014E6 0651ca7e                         ? addi.w     #$ca7e, (a1)
+0014EA 2487                             ? move.l     d7, (a2)
+0014EC c4f1476cee8f                     ? mulu.w     $ee8f(a1, invalid.w), d2
+0014F2 6f7b                             ? ble.b      $156f
+0014F4 6877                             ? bvc.b      $156d
+0014F6 f8bc                             ? dc.b       $f8,$bc
+0014F8 ff67                             ? dc.b       $ff,$67
+0014FA f9f7                             ? dc.b       $f9,$f7
+0014FC 23d711168a00                     ? move.l     (a7), $11168a00.l
+001502 1efc48fe                         ? move.b     #$fe, (a7)+
+001506 18dc                             ? move.b     (a4)+, (a4)+
+001508 8ffcc6ce                         ? divs.w     #$c6ce, d7
+00150C 051d                             ? btst.l     d2, (a5)+
+00150E 4656                             ? not.w      (a6)
+001510 64a4                             ? bcc.b      $14b6
+001512 1ff9                             ? dc.b       $1f,$f9
+001514 2e18                             ? move.l     (a0)+, d7
+001516 cdd5                             ? muls.w     (a5), d6
+001518 a8b8                             ? dc.b       $a8,$b8
+00151A fcd1                             ? dc.b       $fc,$d1
+00151C fc61                             ? dc.b       $fc,$61
+00151E aafe                             ? dc.b       $aa,$fe
+001520 7ee4                             ? moveq      #$e4, d7
+001522 19f4                             ? dc.b       $19,$f4
+001524 e8e5                             ? dc.b       $e8,$e5
+001526 274fcfc4                         ? move.l     a7, -$303c(a3)
+00152A fcff                             ? dc.b       $fc,$ff
+00152C 2edf                             ? move.l     (a7)+, (a7)+
+00152E 40a0                             ? negx.l     -(a0)
+001530 b205                             ? cmp.b      d5, d1
+001532 189c                             ? move.b     (a4)+, (a4)
+001534 44cc                             ? dc.b       $44,$cc
+001536 c402                             ? and.b      d2, d2
+001538 5e26                             ? addq.b     #$7, -(a6)
+00153A 99f823ca                         ? suba.l     $23ca.w, a4
+00153E 19fd                             ? dc.b       $19,$fd
+001540 4802                             ? nbcd.b     d2
+001542 da1a                             ? add.b      (a2)+, d5
+001544 3fca                             ? dc.b       $3f,$ca
+001546 7fbf                             ? dc.b       $7f,$bf
+001548 c3764c7f                         ? and.w      d1, $7f(a6, d4.l)
+00154C 7fe4                             ? dc.b       $7f,$e4
+00154E 18bc053e                         ? move.b     #$3e, (a4)
+001552 c78f                             ? exg.l      d3, a7
+001554 a485                             ? dc.b       $a4,$85
+001556 6ccc                             ? bge.b      $1524
+001558 0c46ee49                         ? cmpi.w     #$ee49, d6
+00155C 3f8d5200                         ? move.w     a5, (a7, d5.w * 2)
+001560 fa83                             ? dc.b       $fa,$83
+001562 c38f                             ? exg.l      d1, a7
+001564 fc30                             ? dc.b       $fc,$30
+001566 557f                             ? dc.b       $55,$7f
+001568 3ff2                             ? dc.b       $3f,$f2
+00156A 0ccc                             ? dc.b       $0c,$cc
+00156C f482                             ? dc.b       $f4,$82
+00156E 447946c6d942                     ? neg.w      $46c6d942.l
+001574 6cc4                             ? bge.b      $153a
+001576 f9de                             ? dc.b       $f9,$de
+001578 b461                             ? cmp.w      -(a1), d2
+00157A a03f                             ? dc.b       $a0,$3f
+00157C 044a                             ? dc.b       $04,$4a
+00157E 2940ee97                         ? move.l     d0, -$1169(a4)
+001582 dc8f                             ? add.l      a7, d6
+001584 d82c8088                         ? add.b      -$7f78(a4), d4
+001588 8bfd                             ? dc.b       $8b,$fd
+00158A 23fc74fb23fe63a0bf17             ? move.l     #$74fb23fe, $63a0bf17.l
+001594 09c0                             ? bset.b     d4, d0
+001596 fc4c                             ? dc.b       $fc,$4c
+001598 fe88                             ? dc.b       $fe,$88
+00159A 487f                             ? dc.b       $48,$7f
+00159C d47f                             ? dc.b       $d4,$7f
+00159E 98b23f282223                     ? sub.l      $2223(a2, d3.l * 8), d4
+0015A4 020c                             ? dc.b       $02,$0c
+0015A6 44684640                         ? neg.w      $4640(a0)
+0015AA c6cc                             ? dc.b       $c6,$cc
+0015AC 8a66                             ? or.w       -(a6), d5
+0015AE 6465                             ? bcc.b      $1615
+0015B0 8b8b                             ? dc.b       $8b,$8b
+0015B2 c440                             ? and.w      d0, d2
+0015B4 047f                             ? dc.b       $04,$7f
+0015B6 2d40bc87                         ? move.l     d0, -$4379(a6)
+0015BA f2fd                             ? dc.b       $f2,$fd
+0015BC 8419                             ? or.b       (a1)+, d2
+0015BE df8f                             ? addx.l     -(a7), -(a7)
+0015C0 f08f                             ? dc.b       $f0,$8f
+0015C2 62fe                             ? bhi.b      $15c2
+0015C4 143ccb8f                         ? move.b     #$8f, d2
+0015C8 c440                             ? and.w      d0, d2
+0015CA c07f                             ? dc.b       $c0,$7f
+0015CC af00                             ? dc.b       $af,$00
+0015CE e0cc                             ? dc.b       $e0,$cc
+0015D0 f747                             ? dc.b       $f7,$47
+0015D2 8b0a50bb                         ? sbcd       -(a2), -(a5), #$50bb
+0015D6 b07f                             ? dc.b       $b0,$7f
+0015D8 ffc8                             ? dc.b       $ff,$c8
+0015DA c394                             ? and.l      d1, (a4)
+0015DC fd41                             ? dc.b       $fd,$41
+0015DE 118408cc                         ? move.b     d4, -$34(a0, d0.l)
+0015E2 c008                             ? dc.b       $c0,$08
+0015E4 b0c4                             ? cmpa.w     d4, a0
+0015E6 4ccc                             ? dc.b       $4c,$cc
+0015E8 9c43                             ? sub.w      d3, d6
+0015EA c650                             ? and.w      (a0), d3
+0015EC 7f66                             ? dc.b       $7f,$66
+0015EE f267                             ? dc.b       $f2,$67
+0015F0 1eca                             ? dc.b       $1e,$ca
+0015F2 44f703e0bbfd                     ? move.w     $bbfd(invalid.w), ccr
+0015F8 d1fd                             ? dc.b       $d1,$fd
+0015FA 3dc9                             ? dc.b       $3d,$c9
+0015FC bf26                             ? eor.b      d7, -(a6)
+0015FE c650                             ? and.w      (a0), d3
+001600 7f0d                             ? dc.b       $7f,$0d
+001602 f407                             ? dc.b       $f4,$07
+001604 44c0                             ? move.w     d0, ccr
+001606 f73b                             ? dc.b       $f7,$3b
+001608 f874                             ? dc.b       $f8,$74
+00160A 778c                             ? dc.b       $77,$8c
+00160C 598a                             ? subq.l     #$4, a2
+00160E 05fe                             ? dc.b       $05,$fe
+001610 7ef4                             ? moveq      #$f4, d7
+001612 7f4f                             ? dc.b       $7f,$4f
+001614 f2af                             ? dc.b       $f2,$af
+001616 8931d45f                         ? or.b       d4, $5f(a1, a5.w)
+00161A 03fd                             ? dc.b       $03,$fd
+00161C 7644                             ? moveq      #$44, d3
+00161E 471d                             ? dc.b       $47,$1d
+001620 e0fe                             ? dc.b       $e0,$fe
+001622 7764                             ? dc.b       $77,$64
+001624 d6a3                             ? add.l      -(a3), d3
+001626 1f85c31f8542a150                 ? move.b     d5, ([a7], a4.w * 2, $8542a150)
+00162E 2814                             ? move.l     (a4), d4
+001630 0a000afc                         ? eori.b     #$fc, d0
+001634 4405                             ? neg.b      d5
+001636 1887                             ? move.b     d7, (a4)
+001638 bf80                             ? eor.l      d7, d0
+00163A 0001cac0                         ? ori.b      #$c0, d1

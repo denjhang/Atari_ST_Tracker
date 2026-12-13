@@ -21,3 +21,14 @@ listing 下同名 .bin 是分析字节，.lst 是地址、原始字节、标记�
 * MYM_520、MYM_1MB、MYM_2MB、MM_25 是解压后以 $010000 为基址的内存映像。_packed 是原 PRG 的 TEXT，原始 ZIP 保留文件头及尾部。未初始化 BSS 没有文件字节。MYM_REPL、REPLAY 和 SYSTEM 模块从零计偏移。
 * F 表示沿入口和静态分支推导，? 表示线性扫描，D 表示独立数据段。中断、自修改代码、间接跳转和内嵌表会使判断出错。SYSTEM_2 至 A 多为资源，含 ATOM 压缩数据，这些附加扫描不可当作可执行代码。未做运行时音频验证或可重汇编源码还原。
 * Python 安装 unicorn 2.1.4 和 capstone 5.0.6。将 max.zip、mm.zip 分别解到 max、mm，然后依次运行 python unpack.py 和 python listing.py。解压脚本在模拟内存中把 maxYMiser 启动器的一次系统查询替换为返回零，原文件不变。四个入口均应返回 $10000。checks.txt 和 systems.txt 记录名称、字节数、静态追踪地址数、硬件候选行数、SHA-256。
+
+## 研究与测试
+
+阅读 [中断与数字音色研究](YM2149.md)。仓库保留 [反汇编清单](listing)、硬件索引和校验值。原始发行包及完整内存转储保留在本地。只跑音频实验时，可用以下命令从清单恢复测试输入。
+
+~~~sh
+python -m pip install unicorn==2.1.4
+python -c "from pathlib import Path; [p.with_suffix('.bin').write_bytes(bytes.fromhex(''.join(row.split()[1] for row in p.read_text().splitlines()))) for p in map(Path,['listing/REPLAY.lst','listing/MYM_REPL.lst','listing/SYSTEM_B.lst'])]"
+python verify_audio.py
+python test_musicmon.py
+~~~
