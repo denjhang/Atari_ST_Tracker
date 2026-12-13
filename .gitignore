@@ -1,0 +1,13 @@
+/libs/
+/max/
+/mm/
+/replay/
+/listing/
+/st_sid_player/
+*.dump
+*.zip
+__pycache__/
+local_*.py
+uni.json
+dhs.html
+trace.py
